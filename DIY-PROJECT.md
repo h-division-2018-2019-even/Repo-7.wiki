@@ -1,4 +1,4 @@
- https://nevonprojects.com/automatic-seed-sowing-robot/
+https://nevonprojects.com/automatic-seed-sowing-robot/
 https://www.youtube.com/watch?v=rI8dLB3Z3bc
 https://www.youtube.com/watch?v=zje7rHNDD7c
 https://www.instructables.com/id/Seed-Spreading-Robot/
