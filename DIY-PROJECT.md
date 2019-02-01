@@ -1,8 +1,16 @@
 * https://nevonprojects.com/automatic-seed-sowing-robot/
-* https://www.youtube.com/watch?v=rI8dLB3Z3bc
+* https://www.youtube.com/watch?v=mutkisjubBo
 * https://www.youtube.com/watch?v=zje7rHNDD7c
 * https://www.instructables.com/id/Seed-Spreading-Robot/
 * http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
 * https://www.pinterest.com/zakryk/sowing-christian-seeds-theme-luncheon/
 * https://farm.bot/
 * https://www.raspberrypi.org/blog/farmbot-open-source-cnc-farming-robot/
+* https://www.youtube.com/watch?v=QooHpnYLj1w
+* https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
+* https://www.youtube.com/watch?v=mk5KCz_RVUM
+* https://www.youtube.com/watch?v=L0fIRlOt9bY
+* https://www.youtube.com/watch?v=4-2n4sAJams
+* https://www.youtube.com/watch?v=5Q0s_gQXdRs
+* https://www.youtube.com/watch?v=PPk6FeXI7aw
+* https://www.youtube.com/watch?v=GqAtry7yfCk
