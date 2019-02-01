@@ -1,3 +1,0 @@
-## Introduction
-
-One of the most vital part in agriculture is sowing.The conventional method for sowing is the manual one and it requires more time and the man power shortage is faced continuously .Seed sowing machine makes this task very easy.seed plantation is usually  done by tractors in farms which consumes more fuel.Seed sowing bots are an alternative to tractors,which is fuel efficient and environment friendly too.This reduces the amount of time and work spent on one crop.Seed sowing bot has advanced technology and focuses on improved way of seed sowing process.This bots are easy to use and cost efficient.This is very helpful when there is non availability of sufficient labor and also to meet the future demands farmers have to implement on this technology.
