@@ -62,6 +62,15 @@ Brush type motors are cheaper than brush less motors and they are more commonly 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkOKaUYq_BfuNRYB9q9Mi3sHmYL7Vcx4yRigKWbxE6HIRcHB3p)
 
+## Battery
+
+Historically, the word "Battery", was used to describes a "series of similar objects grouped together to perform a function" as in a battery of artillery. In 1949, Benjamin Franklin first used the term to describe a serise of capacitors he had linked together for his electricity experiment.
+A Batteries are a collection of one or more cell whose chemical reacion create a flow of elctrons in circuit .All batteries are made up of three basic components: an anode('+ve'side),a cathode ('-ve'side),and some kind of electrolyte (a substance that chemically reacts with anode and cathode).
+ When the anode and cathode of a battery is connected to a circuit, a chemical reaction takes place between the anode and electrolyte. This reaction causes electrons to flow through the circuit and back into the cathode where another chemical reaction takes place. When the material in the cathode or anode is consumed or no longer able to be used in the reaction,the battery is unable to produce electricity. At that point your battery is dead. 
+  Batteries that must be thrown away after use are known as primary batteries. Batteries that can be recharged are known as Secondary batteries.
+A battery's capacity is a measure of the amount of electric charge it can deliver at a specific voltage. Most batteries are rated in amp hours(Ah) or milliamp hours(mAh). Most battery discharge graphs show the battery's voltage as a functiion of capacity . such as these AA battery tests by PowerStream. To figure out if a battery has enough capacity to power your circuit. Find the lowest acceptable voltage and find the associated mAh or Ah rating.
+
+
 
 
 
