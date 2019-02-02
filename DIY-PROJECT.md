@@ -23,7 +23,15 @@
 battery, circuit board etc. this bot functions in the same way as we paddle the cycle in clockwise direction and when the roller like substances revolve one side of it picks the seed and puts in the tube which is having a small hole and moves with nice speed.
 
 * https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
+ 
+*** It's shown that  the seed sowing bot  contains the funnel and in which seed is kept the seed are falling down and 
+      carried by the pulley are which on revolving is dropping 2-3 seeds at particular place and moving forward
+
 * https://www.youtube.com/watch?v=mk5KCz_RVUM
+***:This bot can perform various task from ploughing,sowing,harvesting ,watering etc.this bot is designed similar to 
+   tractor & jcb. which use remote control technology to work and sow 4-5seeds at at a single drop time . 
+
+
 * https://www.youtube.com/watch?v=L0fIRlOt9bY
 * https://www.youtube.com/watch?v=4-2n4sAJams
 * https://www.youtube.com/watch?v=5Q0s_gQXdRs
