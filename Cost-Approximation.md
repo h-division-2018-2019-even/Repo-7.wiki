@@ -1,5 +1,5 @@
 1. S.NO	COMPONENTS	            Online price(Rs)	   Retail price(Rs)
-* 	Arduino Mego + Cable	      825	                     930.00
+* 	Arduino Mega+ Cable	      825	                     930.00
 * 	IR Sensor	              55	                     60.00
 * 	60 or 30 RPM DC motor	     150	                     170.00
 * 	2 Channel relay  	     95.00	                     140.00* 
