@@ -1,4 +1,4 @@
-#  Components used for seed sowing bot
+## #  Components used for seed sowing bot
 
 Components used in the seed sowing bot are listed below
 ## IR Sensor
@@ -25,6 +25,10 @@ The advantages of a relay lie in its lower inertia of the moving, stability, lon
 ![](https://img.dxcdn.com/productimages/sku_448809_1.jpg)
  <br>
 
+## Arduino
+Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings.The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller. In order to get started, they are simply connected to a computer with a USB cable or with a AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them.
+
+![](http://www.edgefx.in/wp-content/uploads/2014/07/Arduino-Uno-Board.jpg)
      
 
 
