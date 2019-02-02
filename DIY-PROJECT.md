@@ -2,9 +2,13 @@
  ***: It's shown that  the seed sowing bot  contains the funnel and in which seed is kept the seed are falling down and carried by the pulley are which on revolving is dropping 2-3 seeds at particular place and moving forward.It,s wheels are made up of light weight and can walk easily on rough roads.
 * https://www.youtube.com/watch?v=mutkisjubBo
 ***:In this bot they have used  components such as arduino uno,bread board,dc motor for drilling and they are bluetooth technique to make it work efficiently.
-
 * https://www.youtube.com/watch?v=zje7rHNDD7c
+***
+
 * https://www.instructables.com/id/Seed-Spreading-Robot/
+***:The bot is particular made for the pupose of using it in lawn ,where it can throw seed in any direction through seed 
+    spreader it detects the wall through the motor controller and turn right when it is to close to the wall.
+
 * http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
 * https://www.pinterest.com/zakryk/sowing-christian-seeds-theme-luncheon/
 * https://farm.bot/
