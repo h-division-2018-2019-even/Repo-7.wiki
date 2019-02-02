@@ -52,3 +52,10 @@ Jumper wires are simply wires that have connector pins at each end ,allowing the
 
 ![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg)
 
+
+## Hoppers
+
+
+
+It stores the seeds to be sown in the soil.Higher the capacity less the need to refill the hopper during process.
+
