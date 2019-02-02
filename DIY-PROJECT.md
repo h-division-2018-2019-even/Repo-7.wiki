@@ -30,9 +30,10 @@ battery, circuit board etc. this bot functions in the same way as we paddle the 
 * https://www.youtube.com/watch?v=mk5KCz_RVUM
 ***:This bot can perform various task from ploughing,sowing,harvesting ,watering etc.this bot is designed similar to 
    tractor & jcb. which use remote control technology to work and sow 4-5seeds at at a single drop time . 
-
-
 * https://www.youtube.com/watch?v=L0fIRlOt9bY
+
+***:This bot is made up of LegoMindstorm EV3, 2 large motors,gyro sensor,touch sensor and infrared sensor ,this bot can reduce lot of human effort this bot can perform function like ploughing and sowing. seeds are dropped in pefect quantity and  infrared senseor are used to sense the wall and gyro sensor rotate in right direction when wall is to  close.
+
 * https://www.youtube.com/watch?v=4-2n4sAJams
 * https://www.youtube.com/watch?v=5Q0s_gQXdRs
 * https://www.youtube.com/watch?v=PPk6FeXI7aw
