@@ -6,7 +6,7 @@
   ***:In this bot they have used  components such as arduino uno,bread board,dc motor for drilling and they are bluetooth 
      technique to make it work efficiently.
 * https://www.youtube.com/watch?v=zje7rHNDD7c
-*** This bot works automatical after given the instructions it is made by aurdino uno,circuit board and chain is applied 
+*** This bot works automatical after given the instructions it is made by arduino uno,circuit board and chain is applied 
     along the rod to revolve the wheels.
 * https://www.instructables.com/id/Seed-Spreading-Robot/
 ***:The bot is particular made for the pupose of using it in lawn ,where it can throw seed in any direction through seed 
@@ -18,11 +18,11 @@
 
 ***
  It appears like a 3-D printer which can be placed in your backyard to grow through vegetable ,it is powered by 
-        Raspberry pi and Aurdino Mega which make it high tech and seeds are sowing very perfect and this bot can be placed 
+        Raspberry pi and Arduino Mega which make it high tech and seeds are sowing very perfect and this bot can be placed 
        and uses automatic technology to  take care to grow  the seed into  nourished vegetable.
 
 * https://www.youtube.com/watch?v=QooHpnYLj1w
-***: This Seed sowing Bot is Particularly made by using componets such as aurdino mega,bread board ,large polymer wheels ,
+***: This Seed sowing Bot is Particularly made by using componets such as arduino mega,bread board ,large polymer wheels ,
 battery, circuit board etc. this bot functions in the same way as we paddle the cycle in clockwise direction and when the roller like substances revolve one side of it picks the seed and puts in the tube which is having a small hole and moves with nice speed.
 
 * https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
