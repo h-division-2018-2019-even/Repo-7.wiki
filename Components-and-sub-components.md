@@ -40,6 +40,11 @@ the belt are not equal. So it is important that one has to identify the higher t
 side and the lower tension side.
 
 ![](https://www.machinedesign.com/sites/machinedesign.com/files/uploads/2016/01/Drive.gif)
+
+## Bread board
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
      
 
 
