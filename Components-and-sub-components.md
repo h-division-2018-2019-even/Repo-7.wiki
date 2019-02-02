@@ -46,15 +46,9 @@ A breadboard is a solder less device for temporary prototype with electronics an
 systems may be prototypes by using breadboards,from small analog and digital circuits to complete central processing units.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
-     
 
+## Jumper Wires
+Jumper wires are simply wires that have connector pins at each end ,allowing them to be used to connect two points to each other without soldering.A jump wire known as jumper,jumper wire,jumper cable,Dupont wire.Which is normally used to interconnect the components of a breadboard or other prototype or test circuit,internally or with other equipment or components,without soldering.Individual jump wires are fitted by inserting their "ends connectors" into the sloters provided in a breadboard,the header connector of a circuit board,or a piece of test equipment.
 
-
-
-
-
-
-
-
-
+![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg)
 
