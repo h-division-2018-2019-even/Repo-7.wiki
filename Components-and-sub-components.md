@@ -16,6 +16,14 @@ A wheel is a circular block of a durable material at whose center has been bored
 ![](https://c7.alamy.com/comp/MCF6RY/no-19-planet-jr-garden-plow-and-cultivator-equipment-1-garden-plow-one-10-inch-sweep-one-cultivator-tooth-one-5-prong-cultivating-attachment-15-inch-steel-wheel-a-valuable-tool-for-the-large-or-small-grower-of-vege-tables-the-complete-assortment-of-cultivat-ing-attachments-enables-you-to-do-the-gar-den-plowing-open-and-close-furrows-for-seeds-hill-up-plants-do-thorough-cultivation-and-kill-veeds-saving-both-time-and-labor-5-50-MCF6RY.jpg)
 <br>
    fig 2 Wheels
+<br>
+## One-channel Relay module
+A relay is an electrically operated device. It has a control system and (also called input circuit or input contactor) and controlled system (also called output circuit or output cont actor). It is frequently used in automatic control circuit. To put it simply, it is an automatic switch to controlling a high-current circuit with a low-current signal.
+
+The advantages of a relay lie in its lower inertia of the moving, stability, long-term reliability and small volume. It is widely adopted in devices of power protection, automation technology, sport, remote control, reconnaissance and communication, as well as in devices of electromechanics and power electronics. Generally speaking, a relay contains an induction part which can reflect input variable like current, voltage, power, resistance, frequency, temperature, pressure, speed and light etc. It also contains an actuator module (output) which can energize or de-energize the connection of controlled circuit. There is an intermediary part between input part and output part that is used to coupling and isolate input current, as well as actuate the output. When the rated value of input (voltage, current and temperature etc.) is above the critical value, the controlled output circuit of relay will be energized or de-energized.
+ <br>
+![](https://img.dxcdn.com/productimages/sku_448809_1.jpg)
+ <br>
 
      
 
