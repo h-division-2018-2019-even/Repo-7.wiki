@@ -15,8 +15,9 @@ A wheel is a circular block of a durable material at whose center has been bored
 <br>
 ![](https://c7.alamy.com/comp/MCF6RY/no-19-planet-jr-garden-plow-and-cultivator-equipment-1-garden-plow-one-10-inch-sweep-one-cultivator-tooth-one-5-prong-cultivating-attachment-15-inch-steel-wheel-a-valuable-tool-for-the-large-or-small-grower-of-vege-tables-the-complete-assortment-of-cultivat-ing-attachments-enables-you-to-do-the-gar-den-plowing-open-and-close-furrows-for-seeds-hill-up-plants-do-thorough-cultivation-and-kill-veeds-saving-both-time-and-labor-5-50-MCF6RY.jpg)
 <br>
+   fig 2 Wheels
 
-
+     
 
 
 
