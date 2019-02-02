@@ -53,42 +53,18 @@ Jumper wires are simply wires that have connector pins at each end ,allowing the
 ![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg)
 
 
-## Hoppers
-![C 4](http://img.directindustry.fr/images_di/photo-g/74452-9853414.jpg)
+## DC Motor
+DC motors are the most common type of motors used in robotics. DC motors appear in a large variety of shapes and sizes: permanent magnet iron core, permanent magnet ironless rotor, permanent magnet brushless, wound field series connected, wound field shunt connected, wound field compound connected, variable reluctance stepper, permanent magnet stepper, and hybrid stepper motors.
 
+Another way of DC motor characterization is brush type and brushless DC motors. This characterization refers to the manner of commutation used in motor, which converts direct current from the batteries into the alternating current required to generate motor action. If this commutation is performed mechanically with brushes, the commutator segments at the ends of the rotating rotor col physically slide against the stationary brushes that are connected to the terminals of motor. These type of motors are brush type DC motors. For brushless motors, the DC is converted into AC in the rotor electronically with position sensors and a microprocessor controller, so no brushes are needed. 
 
-It stores the seeds to be sown in the soil.Higher the capacity less the need to refill the hopper during process.
+Brush type motors are cheaper than brush less motors and they are more commonly used. Advantages of brush less motors over brush type are that they have reduced friction and consequently longer life and finer control for the motor, additionally the brush less motors produce less radio frequency interference. However, the brush less motors have also some disadvantages like the requirement of more extensive control circuitry to do the commutation electronically.
 
-## Wi-Fi microcontroller
+A conventional DC motor is formed by an arrangement of coils and magnets that creates motion from electrical power..
+DC motors are the most common type of motors used in robotics. DC motors appear in a large variety of shapes and sizes: permanent magnet iron core, permanent magnet ironless rotor, permanent magnet brushless, wound field series connected, wound field shunt connected, wound field compound connected, variable reluctance stepper, permanent magnet stepper, and hybrid stepper motors.
 
-![C 2](https://www.bc-robotics.com/wp-content/uploads/2015/05/esp8266-1-1.jpg)
-It is used to connect wi-fi network and make simple TCP/IP connections using commands.
-
-## Battery
-
-![C 3](https://electricscooterparts.com/images5/BAT-12V7AH.jpg)
-
-It is used as energy source as in form of electrical energy.
-
-# D.C Motor
-![C 5](https://rukminim1.flixcart.com/image/704/704/j8684280/learning-toy/w/5/x/12-volt-dc-motor-aptechdeals-original-imaey75jfj968mde.jpeg?q=70)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkOKaUYq_BfuNRYB9q9Mi3sHmYL7Vcx4yRigKWbxE6HIRcHB3p)
 
 
 
-## Wire stripper
-
-Wire stripper
-
-![C 6](https://www.circuitspecialists.com/content/246572/HT-108-0.jpg)
-
-It is small hand-held device used to strip the electrical insulation from electric wires.
-
-## SG-90 Servo
-
-SG-9 servo
-
-![C 6](https://5.imimg.com/data5/JX/FK/MY-64433851/sg90-servo-motor-500x500.jpg)
-
-
-Tiny and light-weight with high output power.
 
