@@ -54,14 +54,11 @@ Jumper wires are simply wires that have connector pins at each end ,allowing the
 
 
 ## DC Motor
-DC motors are the most common type of motors used in robotics. DC motors appear in a large variety of shapes and sizes: permanent magnet iron core, permanent magnet ironless rotor, permanent magnet brushless, wound field series connected, wound field shunt connected, wound field compound connected, variable reluctance stepper, permanent magnet stepper, and hybrid stepper motors.
+DC motors are the most common type of motors used in robotics. DC motors appear in a large variety of shapes and sizes: permanent magnet iron core, permanent magnet iron less rotor, permanent magnet brush less, wound field series connected, wound field shunt connected, wound field compound connected, variable reluctance stepper, permanent magnet stepper, and hybrid stepper motors.
 
-Another way of DC motor characterization is brush type and brushless DC motors. This characterization refers to the manner of commutation used in motor, which converts direct current from the batteries into the alternating current required to generate motor action. If this commutation is performed mechanically with brushes, the commutator segments at the ends of the rotating rotor col physically slide against the stationary brushes that are connected to the terminals of motor. These type of motors are brush type DC motors. For brushless motors, the DC is converted into AC in the rotor electronically with position sensors and a microprocessor controller, so no brushes are needed. 
+Another way of DC motor characterization is brush type and brush less DC motors. This characterization refers to the manner of commutation used in motor, which converts direct current from the batteries into the alternating current required to generate motor action. The universal motor can operate on direct current but it is light weight brushed are used in tools,toys and appliances. larger DC motors are used propulsion of electric vehicles ,elevators,hoists or on drives of steel rolling mills.   
 
-Brush type motors are cheaper than brush less motors and they are more commonly used. Advantages of brush less motors over brush type are that they have reduced friction and consequently longer life and finer control for the motor, additionally the brush less motors produce less radio frequency interference. However, the brush less motors have also some disadvantages like the requirement of more extensive control circuitry to do the commutation electronically.
-
-A conventional DC motor is formed by an arrangement of coils and magnets that creates motion from electrical power..
-DC motors are the most common type of motors used in robotics. DC motors appear in a large variety of shapes and sizes: permanent magnet iron core, permanent magnet ironless rotor, permanent magnet brushless, wound field series connected, wound field shunt connected, wound field compound connected, variable reluctance stepper, permanent magnet stepper, and hybrid stepper motors.
+Brush type motors are cheaper than brush less motors and they are more commonly used. Advantages of brush less motors over brush type are that they have reduced friction and consequently longer life and finer control for the motor.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkOKaUYq_BfuNRYB9q9Mi3sHmYL7Vcx4yRigKWbxE6HIRcHB3p)
 
