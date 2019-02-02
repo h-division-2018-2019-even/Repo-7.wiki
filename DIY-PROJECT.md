@@ -12,8 +12,6 @@
 * https://www.instructables.com/id/Seed-Spreading-Robot/
 ***:The bot is particular made for the pupose of using it in lawn ,where it can throw seed in any direction through seed 
     spreader it detects the wall through the motor controller and turn right when it is to close to the wall.
-
-* http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
 * https://www.pinterest.com/zakryk/sowing-christian-seeds-theme-luncheon/
 * https://farm.bot/
 * https://www.raspberrypi.org/blog/farmbot-open-source-cnc-farming-robot/
