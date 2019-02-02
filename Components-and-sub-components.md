@@ -12,8 +12,9 @@ An IR sensor can measure the heat of an object as well as detects the motion.The
 
 ## Wheels
 A wheel is a circular block of a durable material at whose center has been bored a circular hole.The simple concept of force transformation gives shape to this machine where two segments i.e. a wheel is attached to a smaller axle and their rotations create the force. The rotation is possible due to the bearing or hinge that gives support to the axle. These make them very much suitable for all terrain movability and they provide enough grip friction.
-
-![fig 2](http://globe-views.com/dcim/dreams/wheel/wheel-01.jpg)
+<br>
+![](https://c7.alamy.com/comp/MCF6RY/no-19-planet-jr-garden-plow-and-cultivator-equipment-1-garden-plow-one-10-inch-sweep-one-cultivator-tooth-one-5-prong-cultivating-attachment-15-inch-steel-wheel-a-valuable-tool-for-the-large-or-small-grower-of-vege-tables-the-complete-assortment-of-cultivat-ing-attachments-enables-you-to-do-the-gar-den-plowing-open-and-close-furrows-for-seeds-hill-up-plants-do-thorough-cultivation-and-kill-veeds-saving-both-time-and-labor-5-50-MCF6RY.jpg)
+<br>
 
 
 
