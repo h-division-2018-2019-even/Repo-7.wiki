@@ -11,5 +11,19 @@ An infrared  sensor circuit is one of the basic and popular sensor module in an 
 An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
 ## Wheels
-A wheel is a circular block of a durable material at whose centre has been bored a circular hole.The simple concept of force transformation gives shape to this machine where two segments i.e. a wheel is attached to a smaller axle and their rotations create the force. The rotation is possible due to the bearing or hinge that gives support to the axle. These make them very much suitable for all terrain movability and they provide enough grip friction.
+A wheel is a circular block of a durable material at whose center has been bored a circular hole.The simple concept of force transformation gives shape to this machine where two segments i.e. a wheel is attached to a smaller axle and their rotations create the force. The rotation is possible due to the bearing or hinge that gives support to the axle. These make them very much suitable for all terrain movability and they provide enough grip friction.
+
+![fig 2](http://globe-views.com/dcim/dreams/wheel/wheel-01.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
 
