@@ -17,3 +17,4 @@
 * https://www.youtube.com/watch?v=5Q0s_gQXdRs
 * https://www.youtube.com/watch?v=PPk6FeXI7aw
 * https://www.youtube.com/watch?v=GqAtry7yfCk
+***:This bot can perform various agricultural task ,this bot uses solar energy to work to conserve enrgy,in this 12 vsolar panel is applied,12V-7.2A battery is used to store solar energy it contain polymer wheel which make it smooth for moving and it uses seed sower & seed controller to drop seed in perfect way.
