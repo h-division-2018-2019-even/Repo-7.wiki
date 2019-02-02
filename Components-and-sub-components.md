@@ -59,3 +59,53 @@ Jumper wires are simply wires that have connector pins at each end ,allowing the
 
 It stores the seeds to be sown in the soil.Higher the capacity less the need to refill the hopper during process.
 
+## Wi-Fi microcontroller
+
+wi-fi microcontroller
+
+It is used to connect wi-fi network and make simple TCP/IP connections using commands.
+
+## Jumper wires
+
+Jumper wires
+
+Electrical wire normally used to interconnect components of breadboard or other prototype to test circuit.
+
+## Battery
+
+Battery
+
+It is used as energy source as in form of electrical energy.
+
+
+
+## Aurdino
+
+Aurdino
+
+Open source electronic prototyping platform enabling users to create interactive electronic objects.
+
+## IR sensor
+
+IR sensor
+
+Device which detects IR radiation falling on it.
+
+## Bread Board
+
+Bread Board
+
+It is solderless device used for temporary prototype with electronics and test circuit designs.
+
+## Wire stripper
+
+Wire stripper
+
+It is small hand-held device used to strip the electrical insulation from electric wires.
+
+## SG-90 Servo
+
+SG-9 servo
+
+Tiny and light-weight with high output power.
+
