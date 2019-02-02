@@ -19,6 +19,8 @@
 ***:It is the one of the best bot made till yet it uses solar energy woking and it is created by a software which make it efficent and reduce labour cost,by using this machine farmer can learn new method to grow various type of vegetable and various grocery material ,it is world uses and it's demand is too high.
 
 * https://www.raspberrypi.org/blog/farmbot-open-source-cnc-farming-robot/
+*** It appears like a 3-D printer which can be placed in your backyard to grow through vegetable ,it is powered by Raspberry pi and Aurdino Mega which make it high tech and seeds are sowing very perfect and this bot can be placed and uses automatic technology to  take care to grow  the seed into  nourished vegetable.
+
 * https://www.youtube.com/watch?v=QooHpnYLj1w
 * https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
 * https://www.youtube.com/watch?v=mk5KCz_RVUM
