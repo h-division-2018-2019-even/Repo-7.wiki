@@ -35,6 +35,9 @@ battery, circuit board etc. this bot functions in the same way as we paddle the 
 ***:This bot is made up of LegoMindstorm EV3, 2 large motors,gyro sensor,touch sensor and infrared sensor ,this bot can reduce lot of human effort this bot can perform function like ploughing and sowing. seeds are dropped in pefect quantity and  infrared senseor are used to sense the wall and gyro sensor rotate in right direction when wall is to  close.
 
 * https://www.youtube.com/watch?v=4-2n4sAJams
+***:This bot is quite large in size nearly 2ft it also works on remote sensor technology ,it performs various functions 
+    like sowing, ploughing etc it has solar panel on top to charge the battery and work by cinserving the energy.
+
 * https://www.youtube.com/watch?v=5Q0s_gQXdRs
 * https://www.youtube.com/watch?v=PPk6FeXI7aw
 * https://www.youtube.com/watch?v=GqAtry7yfCk
