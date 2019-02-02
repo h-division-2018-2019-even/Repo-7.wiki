@@ -87,8 +87,8 @@ It is small hand-held device used to strip the electrical insulation from electr
 
 SG-9 servo
 
-
-
 ![C 6](https://5.imimg.com/data5/JX/FK/MY-64433851/sg90-servo-motor-500x500.jpg)
+
+
 Tiny and light-weight with high output power.
 
