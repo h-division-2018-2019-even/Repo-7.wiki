@@ -10,9 +10,14 @@
     along the rod to revolve the wheels.
 
 * https://www.instructables.com/id/Seed-Spreading-Robot/
+
+***
+
 ***:The bot is particular made for the pupose of using it in lawn ,where it can throw seed in any direction through seed 
     spreader it detects the wall through the motor controller and turn right when it is to close to the wall.
 * https://farm.bot/
+***:It is the one of the best bot made till yet it uses solar energy woking and it is created by a software which make it efficent and reduce labour cost,by using this machine farmer can learn new method to grow various type of vegetable and various grocery material ,it is world uses and it's demand is too high.
+
 * https://www.raspberrypi.org/blog/farmbot-open-source-cnc-farming-robot/
 * https://www.youtube.com/watch?v=QooHpnYLj1w
 * https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
