@@ -39,6 +39,9 @@ battery, circuit board etc. this bot functions in the same way as we paddle the 
     like sowing, ploughing etc it has solar panel on top to charge the battery and work by cinserving the energy.
 
 * https://www.youtube.com/watch?v=5Q0s_gQXdRs
+
+***:This bots can do various task from drilling,ploughing,sowing etc. they work on automatic technology these bots communicate with each other in the same way as honey bees does. they sow the seed from the funnel via a small duct and it can drop 4-5 seeds at a time.
+
 * https://www.youtube.com/watch?v=PPk6FeXI7aw
 * https://www.youtube.com/watch?v=GqAtry7yfCk
 ***:This bot can perform various agricultural task ,this bot uses solar energy to work to conserve enrgy,in this 12 vsolar panel is applied,12V-7.2A battery is used to store solar energy it contain polymer wheel which make it smooth for moving and it uses seed sower & seed controller to drop seed in perfect way.
