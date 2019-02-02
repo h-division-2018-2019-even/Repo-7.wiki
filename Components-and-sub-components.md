@@ -29,6 +29,17 @@ The advantages of a relay lie in its lower inertia of the moving, stability, lon
 Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings.The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller. In order to get started, they are simply connected to a computer with a USB cable or with a AC-to-DC adapter or battery. Arduino Uno Board varies from all other boards and they will not use the FTDI USB-to-serial driver chip in them.
 
 ![](http://www.edgefx.in/wp-content/uploads/2014/07/Arduino-Uno-Board.jpg)
+
+## Belt and Pulley drive
+The belt drives primarily operate on the friction principle. i.e. the friction between
+the belt and the pulley is responsible for transmitting power from one pulley to the
+other. In other words the driving pulley will give a motion to the belt and the
+motion of the belt will be transmitted to the driven pulley. Due to the presence of
+friction between the pulley and the belt surfaces, tensions on both the sides of
+the belt are not equal. So it is important that one has to identify the higher tension
+side and the lower tension side.
+
+![](https://www.machinedesign.com/sites/machinedesign.com/files/uploads/2016/01/Drive.gif)
      
 
 
