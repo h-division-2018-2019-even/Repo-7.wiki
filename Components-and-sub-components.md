@@ -42,7 +42,8 @@ side and the lower tension side.
 ![](https://www.machinedesign.com/sites/machinedesign.com/files/uploads/2016/01/Drive.gif)
 
 ## Bread board
-A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires where appropriate
+A breadboard is a solderless device for temporary prototype with electronics and test circuit designs. Most electronic components in electronic circuits can be interconnected by inserting their leads or terminals into the holes and then making connections through wires.The solderless breadboad does not require soldering,it is reusable.This makes it easy to use for creating temporary prototypes and experimenting with circuit design.For this reason,solderless breadboards are also popular with students and in technological education.Older one were not having this property.A variety of electronic
+systems may be prototyped 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/400_points_breadboard.jpg/1200px-400_points_breadboard.jpg)
      
