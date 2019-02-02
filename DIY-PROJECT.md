@@ -10,9 +10,6 @@
     along the rod to revolve the wheels.
 
 * https://www.instructables.com/id/Seed-Spreading-Robot/
-
-***
-
 ***:The bot is particular made for the pupose of using it in lawn ,where it can throw seed in any direction through seed 
     spreader it detects the wall through the motor controller and turn right when it is to close to the wall.
 * https://farm.bot/
@@ -22,6 +19,9 @@
 *** It appears like a 3-D printer which can be placed in your backyard to grow through vegetable ,it is powered by Raspberry pi and Aurdino Mega which make it high tech and seeds are sowing very perfect and this bot can be placed and uses automatic technology to  take care to grow  the seed into  nourished vegetable.
 
 * https://www.youtube.com/watch?v=QooHpnYLj1w
+***: This Seed sowing Bot is Particularly made by using componets such as aurdino mega,bread board ,large polymer wheels ,
+battery, circuit board etc. this bot functions in the same way as we paddle the cycle in clockwise direction and when the roller like substances revolve one side of it picks the seed and puts in the tube which is having a small hole and moves with nice speed.
+
 * https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
 * https://www.youtube.com/watch?v=mk5KCz_RVUM
 * https://www.youtube.com/watch?v=L0fIRlOt9bY
