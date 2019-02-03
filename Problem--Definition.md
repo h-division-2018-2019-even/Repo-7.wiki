@@ -14,7 +14,7 @@ Sl.No|Question|Answer|Criteria|
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|What should be the cost of the bot ?| The bot should be around Rs.4000|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
-10|What type of work is expected from the bot ?|sowing,ploughing,entertainment|Function
+10|What type of function is expected from the bot ?|sowing,ploughing,entertainment|Function
 11|When do you want to use the bot?|when there is need to sow the seeds|Function
 12|For how long it should work? |for 3 hours on single charge |Function
 
@@ -37,12 +37,50 @@ Sl.No|Obseravtion from Lit.Survey |Requirements
 4. Portable
 5. Compatibility
  
-**Prioritizing**
+## Prioritizing
 Objectives|Effective and Inexpensive |Aesthically Pleasing |Safety|Portable|Compatibility|Score
 -|-|-|-|-|-|-|-
-Effective and Inexpensive| | | | |  |   
-Aesthically pleasing| | | | | |
-Safety | | | | | |
-Portable | | |  | | |
-Compatibility | |  |  |   | | 
+Effective and Inexpensive|- |1 |1 |1 |1  |4   
+Aesthically pleasing| 0|- |0 |1 |1 |2
+Safety |0 |1 |- |1 |1 |3
+Portable |0 |0 |0  |- |1 |1
+Compatibility |0 |0  |0  |0   |0 |0 
+
+
+****Ranking Objectives****
+1. Effective and Inexpensive
+2. Safety
+3. Aesthically pleasing
+4. Portable
+5. compartibility
+ 
+## PROBLEM DEFINITION VERSION 1.1
+
+The bot should be able to sow more effectively than other methods it should be powerful and pleasing it should be safe it should be compartible with battery and it should be portable.
+
+## Constraints
+
+1. The weight of the bot should be around 2 kg.
+2. The maximum cost of bot should be Rs.4000.
+3. The bot size should be not more than 2 X 2 feet.
+
+# PROBLEM DEFINITION VERSION 1.2
+
+  The bot should be able to sow more effectively than other methods it should be powerful and pleasing it should be safe 
+  it should be compartible with battery and it should be portable.The weight of the bot should be around 2 kg.The maximum 
+   cost of bot should be Rs.4000.The bot size should be not more than 2 X 2 feet.
+
+### Functions
+
+ 1. The bot should be used for the functions such as sowing,ploughing and for entertainment.
+ 2. The bot should be able to work for atleast 3 hours.
+ 3.  It should be used when there is need to sow the seeds in area where tractor or big machine can not go.
+
+### PROBLEM DEFINTION VERSION 1.3
+
+  The bot should be able to sow more effectively than other methods it should be powerful and pleasing it should be safe 
+  it should be compartible with battery and it should be portable.The weight of the bot should be around 2 kg.The maximum 
+  cost of bot should be Rs.4000.The bot size should be not more than 2 X 2 feet. The bot should be used for the functions 
+  such as sowing,ploughing and for entertainment.The bot should be able to work for atleast 3 hours  It should be used 
+  when there is need to sow the seeds in area where tractor or big machine can not go.
 
