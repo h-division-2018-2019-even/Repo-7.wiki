@@ -17,3 +17,11 @@ Sl.No|Question|Answer|Criteria
 10|What type of work is expected from the bot ?|sowing,ploughing,entertainment|Function
 11|When do you want to use the bot?|when there is need to sow the seeds|Function
 12|For how long it should work? |for 3 hours on single charge |Function
+**Basic Survey and Requirements**
+Sl.No|Obseravtion from Lit.Survey |Requirements
+-|-|-|-
+1|It should drop 2-3 seeds at a place | The bot should drop seed in few seconds on correct place and move further
+2|It should fit anywhere |the size should be 2 X 2 feet
+3|It should be portable | weight maximum 2 kg
+4|Competing cost of the product in market|The maximum cost should be around Rs.4000
+5|It should last longer on single charge| The bot should work for 3 hrs. on single charge
