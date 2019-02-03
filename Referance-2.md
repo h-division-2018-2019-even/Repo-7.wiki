@@ -14,7 +14,7 @@ Sn|Components of parts used|Mechanism/working|Links
 10|LED|Electric Energy to light| |
 11|Resistor Box|To control the specific value of current to flow through the circuit| |
 12|Wi fi microcontroler|Captures surroundings wifi signals| |
-13|Wire stripper|Cutiing | |
+13|Wire stripper|Cutting | |
 14|SG-90 Servo motor|To control the interaction of the motor and also the direction of the motors| |
 15|7805IC|Voltage regulator| |
  
