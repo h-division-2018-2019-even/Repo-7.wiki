@@ -116,13 +116,7 @@ After selecting the right Servo motor for the project, comes the question how to
 
 
 ##  7805IC
-    An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny resistors, capacitors, and 
-    transistors are fabricated. An IC can function as an amplifier,oscillator, timer, counter, computer memory, or 
-    microprocessor. A particular IC is categorized as either linear (analog) or digital, depending on its intended 
-    application.
-    7805 IC is a part of 78xx series of ICs which are used as voltage regulators.The Regulator ICs need minimum 1.5 higher 
-    input voltage than their voltage rating. For example 7805 IC needs minimum 6.5 volts and maximum 35 volts to give 5 
-    volt output. 
-      7805 IC also finds usage in building circuits for inductance meter, phone charger, portable CD player, infrared 
-      remote control extension and UPS power supply circuits.
+   An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny transistors are fabricated. An IC is categorized as either linear (analog) or digital, depend application.
+7805 IC is a part of 78xx series of ICs which are used as voltage regulators. The Regulator input voltage than their voltage rating. For their voltage rating. For example 7805 IC needs minimum 6.5v volts and made volt output.
+7805 IC also finds usage in building circuits for inductance meter, phone charger, portal remote control extension and UPS power supply circuits.
     ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
