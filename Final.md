@@ -213,7 +213,7 @@ After selecting the right Servo motor for the project, comes the question how to
 
 Sn|Components of parts used|Mechanism/working|Links
 -|-|-|-
-01|IR Sensor|It can detect obstacles| |
+01|IR Sensor|It can detect obstacles|https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/ |
 02|Wheels|Mobility | |
 03|One channel Relay|Automatic switch to control high current circuits with low current signals|http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module |
 04|Arduino|A micro controller based on the ATmega328 |https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/ | 
