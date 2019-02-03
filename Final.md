@@ -234,6 +234,24 @@ Sn|Components of parts used|Mechanism/working|Links
 13|Wire stripper|Cutting | |
 14|SG-90 Servo motor|To control the interaction of the motor and also the direction of the motors| |
 15|7805IC|Voltage regulator| |
+S.NO |    COMPONENTS |       ONLINE PRICE(Rs)   |   RETAIL PRICE(Rs)
+-|-|-|-
+1|Arduino Mega + Cable|825|930
+2|IR Sensor|55|60
+3|60 or 30 RPM DC motor|150|170
+4|2 channel relay|95|140
+5|Potentiometer 10K|6|8
+6|Breadboard 440 pts|60|90
+7|Wire stepper|50|55
+8|single strand wire packet|25|35
+9|LED|20|20
+10|Toy servo SG90|125|170
+11|Stepper Motor Driver ULN2003|95|250
+12|Jumper Wire|50|60
+13|12 V 2A Adapter|150|200
+14|7805IC|10|15
+15|Resistor Box 1/4w|35|35
+16|Plastic Box|70|80
  
 
  
