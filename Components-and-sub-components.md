@@ -88,6 +88,8 @@ It is a two-lead semiconductor light source. light-emitting diode (LED) is a two
               circuit requires variable resistances, then there is no need of replacing the resistor. The circuit is 
               directly connected to the resistance box, and by changing the rotary switches, the variable resistances are 
               obtained.
+
+  ![](https://www.ietlabs.com/pub/media/catalog/product/cache/c687aa7517cf01e65c009f6943c2b1e9/h/p/hprs_catalog_photo.jpg)
 ## 7805IC
     An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny resistors, capacitors, and 
     transistors are fabricated. An IC can function as an amplifier,oscillator, timer, counter, computer memory, or 
