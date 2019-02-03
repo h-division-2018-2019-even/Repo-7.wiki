@@ -218,15 +218,15 @@ Sn|Components of parts used|Mechanism/working|Links
 03|One channel Relay|Automatic switch to control high current circuits with low current signals|http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module |
 04|Arduino|A micro controller based on the ATmega328 |https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/ | 
 05|Belt and pulley Drive|Operate on the friction principle|https://en.wikipedia.org/wiki/Belt_(mechanical) |
-06|Bread board|Free circuit Platform| |
+06|Bread board|Free circuit Platform|http://wiring.org.co/learning/tutorials/breadboard/ |
 07|Jumper wire|Conducting Property |http://blog.sparkfuneducation.com/what-is-jumper-wire |
-08|DC motor|Converts Electric energy in to mechanical | |
-09|Battery|To store energy| |
-10|LED|Electric Energy to light| |
+08|DC motor|Converts Electric energy in to mechanical |https://www.electronics-tutorials.ws/io/io_7.html |
+09|Battery|To store energy|https://www.google.com/search?q=battery&oq=Bateery&aqs=chrome.1.69i57j0l5.4846j0j7&sourceid=chrome&ie=UTF-8 |
+10|LED|Electric Energy to light|https://en.wikipedia.org/wiki/Light-emitting_diode |
 11|Resistor Box|To control the specific value of current to flow through the circuit| |
-12|Wi fi microcontroler|Captures surroundings wifi signals| |
+12|Wi fi microcontroler|Captures surroundings wifi signals|https://en.wikipedia.org/wiki/List_of_Wi-Fi_microcontrollers |
 13|Wire stripper|Cutting |https://en.wikipedia.org/wiki/Wire_stripper |
-14|SG-90 Servo motor|To control the interaction of the motor and also the direction of the motors| |
+14|SG-90 Servo motor|To control the interaction of the motor and also the direction of the motors|https://en.wikipedia.org/wiki/Servomotor |
 15|7805IC|Voltage regulator| |
 
 ### COST ESTIMATION
