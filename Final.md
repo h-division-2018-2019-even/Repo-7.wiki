@@ -24,6 +24,8 @@ Sowing seeds was once a laborious manual process. Modern agriculture improved on
 Seed sowing robots:
 We all know technology is a boon when used in right way. Seed sowing bot is one of that. Robots are simple to use, compact and all the man needs. Robots are as efficient as the other ways and are inexpensive. Every time new software can be added to make the device more precise. Many companies have been working on this as it is the future of agriculture. Robots can be controlled on our smart phones too and they are low maintenance.[11]
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUmFF4YjXgnROtEd_Hh4qhPgGIJrRw7cTY5L_NX3rBy0AXm1ILJw)
+
+# Components used for seed sowing bot
  
 
 
