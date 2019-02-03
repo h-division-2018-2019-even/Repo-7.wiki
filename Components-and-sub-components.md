@@ -107,7 +107,10 @@ wi-fi microcontroller
 
 It is used to connect wi-fi network and make simple TCP/IP connections using commands.It is capable of either hosting an application or offloading al WiFi networking functions from another application processor.Each module comes pre-programmed with an AT command set firmware. meaning,you can simply hook this up to your Arduino device and get about as much WiFi-ability as a WiFi shield offers. The module is an extremely cost effective board with a huge,and ever growing,community.
  This module has a powerful enough on-board processing and storage capability that allows it to be integrated with the sensors and other application specific devices through its GPIOs with minimal development up-front and minimal loading during runtime. Its high degree of on-chip integration allows for minimal external circuitry, including the front-end module,is designed to occupy minimal PCB area. The module supports APSD for VoIP applications and Bluetooth co-existence interfaces. It contains a self-calibrated RF allowing it to work under all operating conditions,and requires no external RF parts.
- There is an almost limitless fountain of information available for the module, all of which has been provided amazing community support. 
+ There is an almost limitless fountain of information available for the module, all of which has been provided amazing community support.
+![](https://cdn-shop.adafruit.com/1200x900/2486-00.jpg)
+
+ 
 
 
 ## wire stripper
