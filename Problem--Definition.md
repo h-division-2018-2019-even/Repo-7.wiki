@@ -1,4 +1,4 @@
-Need statement :Seed Sowing Bot
+**Need statement :Seed Sowing Bot**
 Designers:Aashish kushwaha(804),Ankita Patil(839),Aditya Mutagi(819),Akash chobari
 clients:Raghuraj Sir
 Users:common people
@@ -14,3 +14,5 @@ Sl.No|Question|Answer|Criteria
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|What should be the cost of the bot ?| The bot should be around Rs.4000|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
+10|What type of work is expected from the bot ?|sowing,ploughing,entertainment|Function
+11|When do you want to use the bot?|when there is need to sow the seeds|Function
