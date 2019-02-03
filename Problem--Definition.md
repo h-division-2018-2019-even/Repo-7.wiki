@@ -22,7 +22,7 @@ Sl.No|Question|Answer|Criteria
 **Basic Survey and Requirements**
 
 Sl.No|Obseravtion from Lit.Survey |Requirements
--|-|-
+-|-|-|-
 1|It should drop 2-3 seeds at a place | The bot should drop seed in few seconds on correct place and move further
 2|It should fit anywhere |the size should be 2 X 2 feet
 3|It should be portable | weight maximum 2 kg
