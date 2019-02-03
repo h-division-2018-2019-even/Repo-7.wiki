@@ -16,3 +16,4 @@ Sl.No|Question|Answer|Criteria
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
 10|What type of work is expected from the bot ?|sowing,ploughing,entertainment|Function
 11|When do you want to use the bot?|when there is need to sow the seeds|Function
+12|For how long it should work? |for 3 hours on single charge |Function
