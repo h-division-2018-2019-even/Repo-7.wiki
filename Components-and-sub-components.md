@@ -69,6 +69,10 @@ A Batteries are a collection of one or more cell whose chemical reacion create a
  When the anode and cathode of a battery is connected to a circuit, a chemical reaction takes place between the anode and electrolyte. This reaction causes electrons to flow through the circuit and back into the cathode where another chemical reaction takes place. When the material in the cathode or anode is consumed or no longer able to be used in the reaction,the battery is unable to produce electricity. At that point your battery is dead. 
   Batteries that must be thrown away after use are known as primary batteries. Batteries that can be recharged are known as Secondary batteries.
 A battery's capacity is a measure of the amount of electric charge it can deliver at a specific voltage. Most batteries are rated in amp hours(Ah) or milliamp hours(mAh). Most battery discharge graphs show the battery's voltage as a functiion of capacity . such as these AA battery tests by PowerStream. To figure out if a battery has enough capacity to power your circuit. Find the lowest acceptable voltage and find the associated mAh or Ah rating.
+
+ ![](http://www.biginrobots.com/wp-content/uploads/2012/09/leadacid.jpg)
+
+
 ## LED
  LED Lights:
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
