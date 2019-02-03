@@ -99,7 +99,8 @@ It is a two-lead semiconductor light source. light-emitting diode (LED) is a two
     input voltage than their voltage rating. For example 7805 IC needs minimum 6.5 volts and maximum 35 volts to give 5 
     volt output. 
       7805 IC also finds usage in building circuits for inductance meter, phone charger, portable CD player, infrared 
-      remote control extension and UPS power supply circuits
+      remote control extension and UPS power supply circuits.
+    ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
 
 ## Wi-Fi microcontroller
 
