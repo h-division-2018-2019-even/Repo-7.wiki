@@ -1,5 +1,5 @@
 **Need statement :Seed Sowing Bot**
-Designers:Aashish kushwaha(804),Ankita Patil(839),Aditya Mutagi(819),Akash chobari
+Designers:Aashish kushwaha(804),Ankita Patil(839),Aditya Mutagi(819),Akash chobari(823)
 clients:Raghuraj Sir
 Users:common people
 
