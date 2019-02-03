@@ -229,6 +229,7 @@ Sn|Components of parts used|Mechanism/working|Links
 14|SG-90 Servo motor|To control the interaction of the motor and also the direction of the motors| |
 15|7805IC|Voltage regulator| |
 
+### COST ESTIMATION
 
 S.NO |    COMPONENTS |       ONLINE PRICE(Rs)   |   RETAIL PRICE(Rs)
 -|-|-|-
