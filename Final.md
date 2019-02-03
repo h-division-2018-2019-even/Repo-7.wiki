@@ -214,7 +214,7 @@ After selecting the right Servo motor for the project, comes the question how to
 Sn|Components of parts used|Mechanism/working|Links
 -|-|-|-
 01|IR Sensor|It can detect obstacles|![](https://www.elprocus.com/wp-content/uploads/2015/01/ir-sensor.jpg) |
-02|Wheels|Mobility | |
+02|Wheels|Mobility |![](https://c7.alamy.com/comp/MCF6RY/no-19-planet-jr-garden-plow-and-cultivator-equipment-1-garden-plow-one-10-inch-sweep-one-cultivator-tooth-one-5-prong-cultivating-attachment-15-inch-steel-wheel-a-valuable-tool-for-the-large-or-small-grower-of-vege-tables-the-complete-assortment-of-cultivat-ing-attachments-enables-you-to-do-the-gar-den-plowing-open-and-close-furrows-for-seeds-hill-up-plants-do-thorough-cultivation-and-kill-veeds-saving-both-time-and-labor-5-50-MCF6RY.jpg) |
 03|One channel Relay|Automatic switch to control high current circuits with low current signals| |
 04|Arduino|A micro controller based on the ATmega328 | | 
 05|Belt and pulley Drive|Operate on the friction principle| |
