@@ -110,6 +110,9 @@ ll wire strippers are inherently limited gto those wire sizes the ctting  becaus
 
 ![](https://www.horme.com.sg/Images/product/20131114121844XB8MY2APW4DVS_full.jpg)
 
+## SG-90 Servo motor
+After selecting the right Servo motor for the project, comes the question how to use it . As we know thre are three wires coming out of this motor. The decription of the same is given on top of this page. To make this motor rotate we have to power the motor with +5v using the Red and Brown wire and send PWM signals to the Orange colour wire.Hence we need something that could generate PWM signals to make this motor work, this something could be anything like a 555 Timer or other Microcontroller platforms like Arduino, PIc, ARM or even a microprocessor like Raspberry Pie. Now , how to control the direction of the motor can be studied using servo motor.
+
 ##  7805IC
     An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny resistors, capacitors, and 
     transistors are fabricated. An IC can function as an amplifier,oscillator, timer, counter, computer memory, or 
