@@ -2,4 +2,12 @@ Need statement :Seed Sowing Bot
 Designers:Aashish kushwaha(804),Ankita Patil(839),Aditya Mutagi(819),Akash chobari
 clients:Raghuraj Sir
 Users:common people
+
 Sl.No|Question|Answer|Criteria
+-|-|-|-
+1|What is purpose of the bot?| The machine should be able to sow more effectively than other methods|Objective
+2|How do you expect bot to look ?|Bot should look powerful and pleasing |Objective
+3|Which age group do you want to concentrate on ?| People above 15 years of age|Objective
+4|Should the bot be portable ?|YES | Objective
+5|Should the bot be battery operated?|yes it should be battery operated| Objective
+6|Where do you want to use it ?| in small fields,lawn,hilly areas |Objective
