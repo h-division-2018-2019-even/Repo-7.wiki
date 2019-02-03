@@ -25,6 +25,7 @@
       [14]. https://www.youtube.com/watch?v=5Q0s_gQXdRs
       [15]. https://www.youtube.com/watch?v=PPk6FeXI7aw
       [16]. https://www.youtube.com/watch?v=GqAtry7yfCk
+            https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
       [17]. http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module
       [18].https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
       [19].https://en.wikipedia.org/wiki/Belt_(mechanical)
