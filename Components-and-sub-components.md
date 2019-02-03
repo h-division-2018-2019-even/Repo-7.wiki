@@ -90,17 +90,6 @@ It is a two-lead semiconductor light source. light-emitting diode (LED) is a two
               obtained.
 
   ![](https://www.ietlabs.com/pub/media/catalog/product/cache/c687aa7517cf01e65c009f6943c2b1e9/h/p/hprs_catalog_photo.jpg)
-## 7805IC
-    An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny resistors, capacitors, and 
-    transistors are fabricated. An IC can function as an amplifier,oscillator, timer, counter, computer memory, or 
-    microprocessor. A particular IC is categorized as either linear (analog) or digital, depending on its intended 
-    application.
-    7805 IC is a part of 78xx series of ICs which are used as voltage regulators.The Regulator ICs need minimum 1.5 higher 
-    input voltage than their voltage rating. For example 7805 IC needs minimum 6.5 volts and maximum 35 volts to give 5 
-    volt output. 
-      7805 IC also finds usage in building circuits for inductance meter, phone charger, portable CD player, infrared 
-      remote control extension and UPS power supply circuits.
-    ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
 
 ## Wi-Fi microcontroller
 
@@ -120,3 +109,15 @@ Wire stripper is the small hand held device used to strip the electrical insulat
 ll wire strippers are inherently limited gto those wire sizes the ctting  becausse it causes the jaws to twist, as described by Wood in the 1943 patent. All wire strippers are inherently limited to those wire sizes the cutting jaw notches will accommodate. A compound automatic wire stripper's short cutter limits it to ewer notches and a smaller randge of wire sizes than most other types of wire strippers. The accuracy of th ecutting blade openting determines the smallest conductor that can be reliably stripped If the cutter opening is to small it will impinge on th econductor causing excess riction and more tensiion tha nthe wire can withstand. If the cutter opening is to small it will iminge n the conductor causing excess fricton and more tension than the wire can withstand.  
 
 ![](https://www.horme.com.sg/Images/product/20131114121844XB8MY2APW4DVS_full.jpg)
+
+##  7805IC
+    An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny resistors, capacitors, and 
+    transistors are fabricated. An IC can function as an amplifier,oscillator, timer, counter, computer memory, or 
+    microprocessor. A particular IC is categorized as either linear (analog) or digital, depending on its intended 
+    application.
+    7805 IC is a part of 78xx series of ICs which are used as voltage regulators.The Regulator ICs need minimum 1.5 higher 
+    input voltage than their voltage rating. For example 7805 IC needs minimum 6.5 volts and maximum 35 volts to give 5 
+    volt output. 
+      7805 IC also finds usage in building circuits for inductance meter, phone charger, portable CD player, infrared 
+      remote control extension and UPS power supply circuits.
+    ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
