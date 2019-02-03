@@ -4,3 +4,12 @@ Hand sowing - also known as planting is the process of placing handfuls of seed 
 
 Open-field planting is a type sowing used historically in the agricultural context whereby fields are prepared generically and left open, as the name suggests, before being sown directly with seed. The seed is frequently left uncovered at the surface of the soil before germinating and therefore exposed to the prevailing climate and conditions. This is one of the very primitive methods and is not quite efficient too. [7]
 ![](https://thumbor.abcopen.net.au/zeTqO2oN8-LxHWR5BUMDy8rFTKg=/970x970/smart/https://scontent.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/20836926_1412256692228224_5585649524438728704_n.jpg)
+
+Seed Drill: This is the modern method of sowing seeds. It is far  better and more efficient method than sowing by hand and  is usually done by attaching iron drills to a tractor. Seed drills ensure that the seeds are planted at equal intervals and at the correct depth in the soil.but this method requires labors and lot of fuel is used too.[8]
+![](https://ie.kverneland.com/var/kv/storage/images/media/images/kv_da_0001.jpg/136395-8-eng-GB/KV_da_0001.jpg_productslider.jpg)
+
+Sowing behind the plough:
+It is very common method used in villages. It is used for seed like maize, gram, peas, wheat and barley. The machine drops seeds in the furrow behind the plough. Sowing behind the plough can be done by a device known as malobansa. It consists of a bamboo tube provided with a funnel shaped mouth. This is a slow and laborious method.Here both technology and man power is being used.[9]
+
+
+ 
