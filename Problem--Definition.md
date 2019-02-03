@@ -3,7 +3,7 @@ Designers:Aashish kushwaha(804),Ankita Patil(839),Aditya Mutagi(819),Akash choba
 clients:Raghuraj Sir
 Users:common people
 
-Sl.No|Question|Answer|Criteria
+Sl.No|Question|Answer|Criteria|
 -|-|-|-
 1|What is purpose of the bot?| The machine should be able to sow more effectively than other methods|Objective
 2|How do you expect bot to look ?|Bot should look powerful and pleasing |Objective
@@ -22,9 +22,27 @@ Sl.No|Question|Answer|Criteria
 **Basic Survey and Requirements**
 
 Sl.No|Obseravtion from Lit.Survey |Requirements
--|-|-|-
+-|-|-|-|-
 1|It should drop 2-3 seeds at a place | The bot should drop seed in few seconds on correct place and move further
 2|It should fit anywhere |the size should be 2 X 2 feet
 3|It should be portable | weight maximum 2 kg
 4|Competing cost of the product in market|The maximum cost should be around Rs.4000
 5|It should last longer on single charge| The bot should work for 3 hrs. on single charge
+
+**LIST OF OBJECTIVES**
+ **Objectives**
+1. Effective and Inexpensive
+2. Aesthically pleasing
+3. Safety
+4. Portable
+5. Compatibility
+ 
+**Prioritizing**
+Objectives|Effective and Inexpensive |Aesthically Pleasing |Safety|Portable|Compatibility|Score
+-|-|-|-|-|-|-|-
+Effective and Inexpensive| | | | |  |   
+Aesthically pleasing| | | | | |
+Safety | | | | | |
+Portable | | |  | | |
+Compatibility | |  |  |   | | 
+
