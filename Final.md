@@ -234,6 +234,8 @@ Sn|Components of parts used|Mechanism/working|Links
 13|Wire stripper|Cutting | |
 14|SG-90 Servo motor|To control the interaction of the motor and also the direction of the motors| |
 15|7805IC|Voltage regulator| |
+
+
 S.NO |    COMPONENTS |       ONLINE PRICE(Rs)   |   RETAIL PRICE(Rs)
 -|-|-|-
 1|Arduino Mega + Cable|825|930
