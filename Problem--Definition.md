@@ -17,6 +17,8 @@ Sl.No|Question|Answer|Criteria
 10|What type of work is expected from the bot ?|sowing,ploughing,entertainment|Function
 11|When do you want to use the bot?|when there is need to sow the seeds|Function
 12|For how long it should work? |for 3 hours on single charge |Function
+
+
 **Basic Survey and Requirements**
 Sl.No|Obseravtion from Lit.Survey |Requirements
 -|-|-|-
