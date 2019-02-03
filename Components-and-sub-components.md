@@ -78,6 +78,8 @@ A battery's capacity is a measure of the amount of electric charge it can delive
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
  EDs have many advantages over incandescent light sources, including lower energy consumption, longer lifetime, improved physical robustness, smaller size, and faster switching. Light-emitting diodes are used in applications as diverse as aviation lighting, automotive headlamps, advertising, general lighting, traffic signals, camera flashes, lighted wallpaper and medical devices. They are also significantly more energy efficient and, arguably, have fewer environmental concerns linked to their disposal.
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/220px-LED%2C_5mm%2C_green_%28en%29.svg.png)
+
 ## Resistor Box
   Definition: The box which contains the resistors of different values for estimating and comparing the resistance is 
               known as the resistance box. The accuracy of the resistance box is very high. The main application of the 
