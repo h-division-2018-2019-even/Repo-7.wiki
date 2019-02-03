@@ -38,13 +38,14 @@ Sl.No|Obseravtion from Lit.Survey |Requirements
 5. Compatibility
  
 ## Prioritizing
-Objectives|Effective and Inexpensive |Aesthically Pleasing |Safety|Portable|Compatibility|Score
--|-|-|-|-|-|-|-
-Effective and Inexpensive|- |1 |1 |1 |1  |4   
-Aesthically pleasing| 0|- |0 |1 |1 |2
-Safety |0 |1 |- |1 |1 |3
-Portable |0 |0 |0  |- |1 |1
-Compatibility |0 |0  |0  |0   |0 |0 
+
+Objectives |Effective and Inexpensive | Aesthically Pleasing |Safety | portable | Compatibility| score
+-|-|-|-|-|-|-
+Effective and Inexpensive | *** | 1 | 1 | 1 | 1 | 4
+Aesthically Pleasing | 0| *** | 0 | 1 | 1 | 2
+Safety | 0 | 1 | *** | 1 | 1 | 3
+portable | 0 | 0 | 0 | *** | 1| 1
+Compatibility | 0 | 0 | 0 | 0 | *** | 0
 
 
 ****Ranking Objectives****
