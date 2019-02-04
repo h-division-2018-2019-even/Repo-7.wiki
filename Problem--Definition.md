@@ -32,7 +32,7 @@ S.No | Observation  from Lit. Survey  | Requirements
 **LIST OF OBJECTIVES**
  **Objectives**
 1. Effective and Inexpensive
-2. Aesthically pleasing
+2. Aesthetically pleasing
 3. Safety
 4. Portable
 5. Compatibility
@@ -51,7 +51,7 @@ Compatibility | 0 | 0 | 0 |1| *** | 1
 ****Ranking Objectives****
 1. Effective and Inexpensive
 2. Safety
-3. Aesthically pleasing
+3. Aesthetically pleasing
 4. Portable
 5. compartibility
  
