@@ -14,6 +14,7 @@ Seed Drill: This is the modern method of sowing seeds. It is far  better and mor
 
 Sowing behind the plough:
 It is very common method used in villages. It is used for seed like maize, gram, peas, wheat and barley. The machine drops seeds in the furrow behind the plough. Sowing behind the plough can be done by a device known as malobansa. It consists of a bamboo tube provided with a funnel shaped mouth. This is a slow and laborious method.Here both technology and man power is being used.[9]
+
 ![](http://www.nzdl.org/gsdl/collect/hdl/index/assoc/HASH7d1d.dir/p125c.png)
 
 Entering the smart world-smart tractors:
