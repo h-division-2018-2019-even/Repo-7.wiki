@@ -201,6 +201,8 @@ ll wire strippers are inherently limited gto those wire sizes the ctting  becaus
 
 ## SG-90 Servo motor
 After selecting the right Servo motor for the project, comes the question how to use it . As we know thre are three wires coming out of this motor. The decription of the same is given on top of this page. To make this motor rotate we have to power the motor with +5v using the Red and Brown wire and send PWM signals to the Orange colour wire.Hence we need something that could generate PWM signals to make this motor work, this something could be anything like a 555 Timer or other Microcontroller platforms like Arduino, PIc, ARM or even a microprocessor like Raspberry Pie. Now , how to control the direction of the motor can be studied using servo motor.
+![](https://diygeeks.org/wp-content/uploads/2016/08/sg90.jpg)
+
 
 
 
