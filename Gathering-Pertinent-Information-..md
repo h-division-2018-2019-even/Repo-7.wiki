@@ -8,18 +8,19 @@ Hand sowing - also known as planting is the process of placing handfuls of seed 
 ![](https://www.gardeningknowhow.com/wp-content/uploads/2017/08/sow-thinly.jpg)
 
 Open-field planting is a type sowing used historically in the agricultural context whereby fields are prepared generically and left open, as the name suggests, before being sown directly with seed. The seed is frequently left uncovered at the surface of the soil before germinating and therefore exposed to the prevailing climate and conditions. This is one of the very primitive methods and is not quite efficient too. [7]
-![](https://thumbor.abcopen.net.au/zeTqO2oN8-LxHWR5BUMDy8rFTKg=/970x970/smart/https://scontent.cdninstagram.com/t51.2885-15/s640x640/sh0.08/e35/20836926_1412256692228224_5585649524438728704_n.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/6/6e/Paddy_sowing_in_Chaudwar_Kataka.jpg)
 
 Seed Drill: This is the modern method of sowing seeds. It is far  better and more efficient method than sowing by hand and  is usually done by attaching iron drills to a tractor. Seed drills ensure that the seeds are planted at equal intervals and at the correct depth in the soil.but this method requires labors and lot of fuel is used too.[8]
 ![](https://ie.kverneland.com/var/kv/storage/images/media/images/kv_da_0001.jpg/136395-8-eng-GB/KV_da_0001.jpg_productslider.jpg)
 
 Sowing behind the plough:
 It is very common method used in villages. It is used for seed like maize, gram, peas, wheat and barley. The machine drops seeds in the furrow behind the plough. Sowing behind the plough can be done by a device known as malobansa. It consists of a bamboo tube provided with a funnel shaped mouth. This is a slow and laborious method.Here both technology and man power is being used.[9]
+![](http://www.nzdl.org/gsdl/collect/hdl/index/assoc/HASH7d1d.dir/p125c.png)
 
 Entering the smart world-smart tractors:
 Sowing seeds was once a laborious manual process. Modern agriculture improved on that with seeding machines, which can cover more than normal area in less amount of time .Here smart tractors (driverless tractors) are being used. The tractors can be monitored by our smart phones,. The only disadvantage in this method is, huge amount of investment is required and is high maintenance.[10]
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLHIyItQhOkPXtvAD44RK5jJ3IHx9aeCLmjXFevfinHEkhYjXm)
+![](https://www.farmersweekly.co.za/wp-content/uploads/2016/11/Case-IH-concept-driveless-tractor.jpg)
 
 Seed sowing robots:
 We all know technology is a boon when used in right way. Seed sowing bot is one of that. Robots are simple to use, compact and all the man needs. Robots are as efficient as the other ways and are inexpensive. Every time new software can be added to make the device more precise. Many companies have been working on this as it is the future of agriculture. Robots can be controlled on our smart phones too and they are low maintenance.[11]
@@ -210,6 +211,7 @@ After selecting the right Servo motor for the project, comes the question how to
   An integrated circuit (IC) is a semiconductor wafer on which thousands or millions of tiny transistors are fabricated. An IC is categorized as either linear (analog) or digital, depend application.
 7805 IC is a part of 78xx series of ICs which are used as voltage regulators. The Regulator input voltage than their voltage rating. For their voltage rating. For example 7805 IC needs minimum 6.5v volts and made volt output.
 7805 IC also finds usage in building circuits for inductance meter, phone charger, portal remote control extension and UPS power supply circuits.
+
     ![](https://www.engineersgarage.com/sites/default/files/7805_0.jpg)
 
 # Table.1:Probable Components and sub components
