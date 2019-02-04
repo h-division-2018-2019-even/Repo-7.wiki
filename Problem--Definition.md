@@ -45,7 +45,7 @@ Effective and Inexpensive | *** | 1 | 1 | 1 | 1 | 4
 Aesthetically Pleasing | 0| *** | 0 | 1 | 1 | 2
 Safety | 0 | 1 | *** | 1 | 1 | 3
 portable | 0 | 0 | 0 | *** | 1| 1
-Compatibility | 0 | 0 | 0 | 0 | *** | 0
+Compatibility | 0 | 0 | 0 |1| *** | 1
 
 
 ****Ranking Objectives****
