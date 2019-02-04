@@ -4,9 +4,11 @@
 
 ## Existing solutions for the problems
 Hand sowing - also known as planting is the process of placing handfuls of seed over prepared ground, or broadcasting, from which the technological term is derived. Usually, a drag is employed to incorporate the seed into the soil. This method can be used in small farms. Practice and skill is required to sow evenly and at the desired rate. A labor can be used for sowing, though it is less of a help than it is for the smaller seeds. And as we employ a labor this method is not a fit for maximum output.[5]the basic hand sowing equipments are very easily available in market too[6] 
-![Fig[1]](![](https://www.gardeningknowhow.com/wp-content/uploads/2017/08/sow-thinly.jpg))
+
+![fig 1.1](https://www.gardeningknowhow.com/wp-content/uploads/2017/08/sow-thinly.jpg)
 
 Open-field planting is a type sowing used historically in the agricultural context whereby fields are prepared generically and left open, as the name suggests, before being sown directly with seed. The seed is frequently left uncovered at the surface of the soil before germinating and therefore exposed to the prevailing climate and conditions. This is one of the very primitive methods and is not quite efficient too. [7]
+
 ![](https://upload.wikimedia.org/wikipedia/commons/6/6e/Paddy_sowing_in_Chaudwar_Kataka.jpg)
 
 Seed Drill: This is the modern method of sowing seeds. It is far  better and more efficient method than sowing by hand and  is usually done by attaching iron drills to a tractor. Seed drills ensure that the seeds are planted at equal intervals and at the correct depth in the soil.but this method requires labors and lot of fuel is used too.[8]
@@ -276,29 +278,29 @@ S.NO |    COMPONENTS |       ONLINE PRICE(Rs)   |   RETAIL PRICE(Rs)
   6. https://www.pinterest.com/zakryk/sowing-christian-seeds-theme-luncheon/
   7. https://farm.bot/
   8. https://www.raspberrypi.org/blog/farmbot-open-source-cnc-farming-robot/
-  9  https://www.youtube.com/watch?v=QooHpnYLj1w
+  9. https://www.youtube.com/watch?v=QooHpnYLj1w
   10.https://www.youtube.com/watch?v=zje7rHNDD7c&t=39s
-  11.https://www.youtube.com/watch?v=mk5KCz_RVUM
-  12.https://www.youtube.com/watch?v=L0fIRlOt9bY
-  13.https://www.youtube.com/watch?v=4-2n4sAJams
-  14.https://www.youtube.com/watch?v=5Q0s_gQXdRs
-  15.https://www.youtube.com/watch?v=PPk6FeXI7aw
-  16.https://www.youtube.com/watch?v=GqAtry7yfCk
-  17.https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
-  18.https://en.wikipedia.org/wiki/Steering.
-  19.http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module
-  20.https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
-  21.https://en.wikipedia.org/wiki/Belt_(mechanical)
-  22.https://nptel.ac.in/courses/112105125/pdf/mod13les1.pdf
-  23.http://blog.sparkfuneducation.com/what-is-jumper-wire
-  24.https://en.wikipedia.org/wiki/DC_motor
-  25.https://learn.sparkfun.com/tutorials/what-is-a-battery/all
-  26.https://en.wikipedia.org/wiki/Light-emitting_diode
-  27.https://en.m.wikipedia.org/wiki/Resistor
-  28.https://en.wikipedia.org/wiki/List_of_Wi-Fi_microcontrollers
-  29.https://en.wikipedia.org/wiki/Wire_stripper
-  30.https://en.wikipedia.org/wiki/Servomotor
-  31.https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
+  11. https://www.youtube.com/watch?v=mk5KCz_RVUM
+  12. https://www.youtube.com/watch?v=L0fIRlOt9bY
+  13. https://www.youtube.com/watch?v=4-2n4sAJams
+  14. https://www.youtube.com/watch?v=5Q0s_gQXdRs
+  15. https://www.youtube.com/watch?v=PPk6FeXI7aw
+  16. https://www.youtube.com/watch?v=GqAtry7yfCk
+  17. https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+  18. https://en.wikipedia.org/wiki/Steering.
+  19. http://www.geeetech.com/wiki/index.php/One-Channel_Relay_module
+  20. https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/
+  21. https://en.wikipedia.org/wiki/Belt_(mechanical)
+  22. https://nptel.ac.in/courses/112105125/pdf/mod13les1.pdf
+  23. http://blog.sparkfuneducation.com/what-is-jumper-wire
+  24. https://en.wikipedia.org/wiki/DC_motor
+  25. https://learn.sparkfun.com/tutorials/what-is-a-battery/all
+  26. https://en.wikipedia.org/wiki/Light-emitting_diode
+  27. https://en.m.wikipedia.org/wiki/Resistor
+  28. https://en.wikipedia.org/wiki/List_of_Wi-Fi_microcontrollers
+  29. https://en.wikipedia.org/wiki/Wire_stripper
+  30. https://en.wikipedia.org/wiki/Servomotor
+  31. https://www.electronicshub.org/understanding-7805-ic-voltage-regulator/
   
 
 **Need statement :Seed Sowing Bot**
