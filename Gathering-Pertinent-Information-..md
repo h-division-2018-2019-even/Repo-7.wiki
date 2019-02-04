@@ -4,7 +4,7 @@
 
 ## Existing solutions for the problems
 Hand sowing - also known as planting is the process of placing handfuls of seed over prepared ground, or broadcasting, from which the technological term is derived. Usually, a drag is employed to incorporate the seed into the soil. This method can be used in small farms. Practice and skill is required to sow evenly and at the desired rate. A labor can be used for sowing, though it is less of a help than it is for the smaller seeds. And as we employ a labor this method is not a fit for maximum output.[5]the basic hand sowing equipments are very easily available in market too[6] 
-![](https://www.gardeningknowhow.com/wp-content/uploads/2017/08/sow-thinly.jpg)
+![Fig[1]](![](https://www.gardeningknowhow.com/wp-content/uploads/2017/08/sow-thinly.jpg))
 
 Open-field planting is a type sowing used historically in the agricultural context whereby fields are prepared generically and left open, as the name suggests, before being sown directly with seed. The seed is frequently left uncovered at the surface of the soil before germinating and therefore exposed to the prevailing climate and conditions. This is one of the very primitive methods and is not quite efficient too. [7]
 ![](https://upload.wikimedia.org/wikipedia/commons/6/6e/Paddy_sowing_in_Chaudwar_Kataka.jpg)
