@@ -14,7 +14,7 @@ Sl.No|Question|Answer|Criteria|
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|What should be the cost of the bot ?| The bot should be around Rs.4000|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
-10|What type of function is expected from the bot ?|sowing,ploughing,entertainment|Function
+10|should the bot be weather resistant?|yes|Function
 11|When do you want to use the bot?|when there is need to sow the seeds|Function
 12|For how long it should work? |for 3 hours on single charge |Function
 
@@ -73,9 +73,9 @@ The bot should be able to sow more effectively than other methods it should be A
 
 ### Functions
 
- 1. The bot should be used for the functions such as sowing,ploughing and for entertainment.
+ 1. The bot should be used for the functions such as sowing,ploughing .
  2. The bot should be able to work for atleast 3 hours.
- 3.  It should be used when there is need to sow the seeds in area where tractor or big machine can not go.
+ 3.  It should be weather resistant.
 
 ### PROBLEM DEFINTION VERSION 1.3
 
