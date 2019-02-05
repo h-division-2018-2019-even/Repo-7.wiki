@@ -9,14 +9,15 @@ Sl.No|Question|Answer|Criteria|
 2|How do you expect bot to look ?|Bot should look Aesthetically pleasing |Objective
 3|Which age group do you want to concentrate on ?| People above 15 years of age|Objective
 4|Should the bot be portable ?|YES | Objective
-5|Should the bot be battery operated?|yes it should be battery operated| Objective
+5|regions where should be use|yes it should be battery operated| Objective
 6|Where do you want to use it ?| in small fields,lawn,hilly areas |Objective
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|What should be the cost of the bot ?| The bot should be around Rs.4000|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
-10|should the bot be weather resistant?|yes|Function
-11|When do you want to use the bot?|when there is need to sow the seeds|Function
-12|For how long it should work? |for 3 hours on single charge |Function
+10|Identification of obstacles?|yes|Function
+11|Alarm Detection at the shortage of seeds|yes|Function 
+12||when there is need to sow the seeds|Function
+13|For how long it should work? |for 3 hours on single charge |Function
 
 
 # **Basic Survey and Requirements**
