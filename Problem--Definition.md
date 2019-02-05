@@ -9,15 +9,17 @@ Sl.No|Question|Answer|Criteria|
 2|How do you expect bot to look ?|Bot should look Aesthetically pleasing |Objective
 3|Which age group do you want to concentrate on ?| People above 15 years of age|Objective
 4|Should the bot be portable ?|YES | Objective
-5|regions where should be use|yes it should be battery operated| Objective
-6|Where do you want to use it ?| in small fields,lawn,hilly areas |Objective
+5|on what type of regions you should it be use?|Hilly regions|Objective
+6|whether it should be remote controlled?|yes|Objective
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
-8|What should be the cost of the bot ?| The bot should be around Rs.4000|Constraint
+8|How many storage compartment should be there?|one|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
+10|cost of bot?|it should not exceed more than 4000|Constraint
 10|Identification of obstacles?|yes|Function
-11|Alarm Detection at the shortage of seeds|yes|Function 
-12||when there is need to sow the seeds|Function
-13|For how long it should work? |for 3 hours on single charge |Function
+11|should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
+12|Alarm Detection at the shortage of seeds|yes|Function
+13|should it fertilize the soil|yes|Function
+
 
 
 # **Basic Survey and Requirements**
@@ -32,29 +34,30 @@ S.No | Observation  from Lit. Survey  | Requirements
 
 **LIST OF OBJECTIVES**
  **Objectives**
-1. Effective and Inexpensive
-2. Aesthetically pleasing
-3. Safety
-4. Portable
-5. Compatibility
+1. Effective 
+2. Remote control
+3. Portable
+4.Storage facility
+5.User Friendly
+
  
 ## Prioritizing
 
-Objectives |Effective and Inexpensive | Aesthetically Pleasing |Safety | portable | Compatibility| score
+Objectives |Effective|Remote control|portable |storage facility|User friendly| score
 -|-|-|-|-|-|-
-Effective and Inexpensive | *** | 1 | 1 | 1 | 1 | 4
-Aesthetically Pleasing | 0| *** | 0 | 1 | 1 | 2
-Safety | 0 | 1 | *** | 1 | 1 | 3
-portable | 0 | 0 | 0 | *** | 1| 1
-Compatibility | 0 | 0 | 0 |1| *** | 1
-
+Effective| *** | 1 | 1 | 1 | 1|0| 4
+Remote control| 0| *** | 1 | 1 | 1|0| 3
+portable | 0 | 0 | 0 | *** | 1|1 |2
+Storage facility|0|1|1|***|0|2|
+User Friendly|0|0|1|1|***
 
 ****Ranking Objectives****
-1. Effective and Inexpensive
-2. Safety
-3. Aesthetically pleasing
-4. Portable
-5. compartibility
+1. Effective 
+2. Remote control
+3. storage facility
+4.portable 
+5.User Friendly
+
  
 ## PROBLEM DEFINITION VERSION 1.1
 
