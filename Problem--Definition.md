@@ -9,7 +9,7 @@ Sl.No|Question|Answer|Criteria|
 2|How do you expect bot to look ?|Bot should look Aesthetically pleasing |Objective
 3|Which age group do you want to concentrate on ?| People above 15 years of age|Objective
 4|Should the bot be portable ?|YES | Objective
-5|on what type of regions you should it be use?|Hilly regions|Objective
+5|on what type of regions should it be used?|Hilly regions|Objective
 6|whether it should be remote controlled?|yes|Objective
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|How many storage compartment should be there?|one|Constraint
