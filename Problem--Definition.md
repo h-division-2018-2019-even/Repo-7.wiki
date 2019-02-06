@@ -49,7 +49,7 @@ Effective| *** | 1 | 1 | 1 | 1|0| 4
 Remote control| 0| *** | 1 | 1 | 1|0| 3
 portable | 0 | 0 | 0 | *** | 1|1 |2
 Storage facility|0|1|1|***|0|2|
-User Friendly|0|0|1|1|***
+User Friendly|0|0|1|1|***|2
 
 ****Ranking Objectives****
 1. Effective 
