@@ -37,8 +37,8 @@ S.No | Observation  from Lit. Survey  | Requirements
 1. Effective 
 2. Remote control
 3. Portable
-4.Storage facility
-5.User Friendly
+4. Storage facility
+5. User Friendly
 
  
 ## Prioritizing
@@ -55,8 +55,8 @@ User Friendly|0|0|1|1|***
 1. Effective 
 2. Remote control
 3. storage facility
-4.portable 
-5.User Friendly
+4. portable 
+5. User Friendly
 
  
 ## PROBLEM DEFINITION VERSION 1.1
@@ -77,15 +77,13 @@ The bot should be able to sow more effectively than other methods it should be A
 
 ### Functions
 
- 1. The bot should be used for the functions such as sowing,ploughing .
- 2. The bot should be able to work for atleast 3 hours.
- 3.  It should be weather resistant.
+ 1. It should be able to detect the obstacles.
+ 2. The alaram detection at the shortage of seed .
+ 3.  It should fetilize the soil.
 
 ### PROBLEM DEFINTION VERSION 1.3
 
   The bot should be able to sow more effectively than other methods it should be Aesthetically pleasing it should be safe 
   it should be compartible with battery and it should be portable.The weight of the bot should be around 2 kg.The maximum 
-  cost of bot should be Rs.4000.The bot size should be not more than 2 X 2 feet. The bot should be used for the functions 
-  such as sowing,ploughing and for entertainment.The bot should be able to work for atleast 3 hours  It should be used 
-  when there is need to sow the seeds in area where tractor or big machine can not go.
+  cost of bot should be Rs.4000.The bot size should be not more than 2 X 2 feet.  It should be able to detect the obstacles.The alaram detection at the shortage of seed .It should fetilize the soil.
 
