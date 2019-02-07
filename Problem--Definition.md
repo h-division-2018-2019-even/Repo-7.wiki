@@ -84,7 +84,7 @@ The bot should be able to place the seeds accurately and  should be stealth and 
  2. It should be able to detect the obstacles.
  3. Must be able to notify when the seeds are about to get over.
  4. Should be able to water the seeds after sowing.
-
+ 5. Should be able to spray fertilizers after sowing.
 ### PROBLEM DEFINTION VERSION 1.3
 
   The bot should be able to sow more effectively than other methods it should be Aesthetically pleasing it should be safe 
