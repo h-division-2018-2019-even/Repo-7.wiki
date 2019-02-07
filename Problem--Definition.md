@@ -5,7 +5,7 @@ Users:common people
 
 Sl.No|Question|Answer|Criteria|
 -|-|-|-
-1|What is purpose of the bot?| The machine should be able to sow accurately at equal spacing's |Objective
+1|What is purpose of the bot?| The machine should be able to sow seeds accurately at equal spacing's |Objective
 2|How do you expect bot to look ?|Bot should look Aesthetically pleasing |Objective
 3|How easy must the device be to use ?| even a layperson must be able to use the device. |Objective
 4|Should the bot be portable ?|YES | Objective
