@@ -54,9 +54,9 @@ User Friendly| 0 | 0 | 1 | *** | 1 | 1 | 3
 
 ****Ranking Objectives****
 1. Accuracy in sowing
-2. Wireless control
-3. portable
-4, robust 
+2. Robust
+3. Wireless control
+4. portable
 5. User Friendly
 
  
