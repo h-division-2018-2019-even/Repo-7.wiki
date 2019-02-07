@@ -7,20 +7,20 @@ Sl.No|Question|Answer|Criteria|
 -|-|-|-
 1|What is purpose of the bot?| The machine should be able to sow accurately at equal spacing's |Objective
 2|How do you expect bot to look ?|Bot should look Aesthetically pleasing |Objective
-3|Which age group do you want to concentrate on ?| People above 15 years of age|Objective
+3|How easy must the device be to use ?| even a layperson must be able to use the device. |Objective
 4|Should the bot be portable ?|YES | Objective
-5|on what type of regions should it be used?|all type of small farms|Objective
+5|How strong the device must be ?|It should be made by robust materials.|Objective
 6|whether it should be wireless controlled?|yes|Objective
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|How many storage compartment should be there?|one|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
-10|cost of bot?|it should not exceed more than 4000|Constraint
+10|What should be the maximum price of the bot?|it should not exceed more than Rs.4000|Constraint
 11|How many hours should the bot work?|3 hours|constraint
-12|Identification of obstacles?|yes|Function
-13|should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
-14|Alarm Detection at the shortage of seeds|yes|Function
-15|should the bot be able to water after sowing|yes|Function
-
+12|Identification of obstacles?|yes, and should be able to chase the obstacles|Function
+13|Should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
+14|Should it have Alarm Detection at the shortage of seeds|yes|Function
+15|Should the bot be able to water after sowing|yes|Function
+16|Should the bot be able to spray fertilizer after sowing | yes | Function
 
 
 # **Basic Survey and Requirements**
@@ -70,7 +70,8 @@ The bot should be able to place the seeds accurately and  should be stealth and 
 2. The maximum cost of bot should be Rs.4000.
 3. The bot size should be not more than 2 X 2 feet.
 4. The bot should have one compartment of seed storage.
-5. The bot should work for 3 hrs.  
+5. The bot should run for 3 hrs on battery.  
+
 # PROBLEM DEFINITION VERSION 1.2
 
   The bot should be able to sow more effectively than other methods it should be Aesthetically pleasing it should be safe 
@@ -78,9 +79,10 @@ The bot should be able to place the seeds accurately and  should be stealth and 
    cost of bot should be Rs.4000.The bot size should be not more than 2 X 2 feet.
 
 ### Functions
+
  1. It should plough the land and sow the seeds. 
  2. It should be able to detect the obstacles.
- 3. The alaram detection at the shortage of seed .
+ 3. Must be able to notify when the seeds are about to get over.
  4. Should be able to water the seeds after sowing.
 
 ### PROBLEM DEFINTION VERSION 1.3
