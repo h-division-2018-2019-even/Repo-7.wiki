@@ -15,10 +15,11 @@ Sl.No|Question|Answer|Criteria|
 8|How many storage compartment should be there?|one|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
 10|cost of bot?|it should not exceed more than 4000|Constraint
-11|Identification of obstacles?|yes|Function
-12|should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
-13|Alarm Detection at the shortage of seeds|yes|Function
-14|should it fertilize the soil|yes|Function
+11|How many hours should the bot work?|3 hours|constraint
+12|Identification of obstacles?|yes|Function
+13|should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
+14|Alarm Detection at the shortage of seeds|yes|Function
+15|should it fertilize the soil|yes|Function
 
 
 
@@ -45,7 +46,7 @@ S.No | Observation  from Lit. Survey  | Requirements
 
 Objectives |Accuracy|Wireless control|portable |User friendly| score
 -|-|-|-|-|-
-Accuracy| *** | 1 | 1 | 1|0| 3
+Accuracy| *** | 1 | 1 | 1|3
 Wireless control| 0| *** | 1 | 1 | 2
 portable | 0 | 1 | *** | 1|2
 User Friendly|0|0|1|***|1
@@ -66,7 +67,8 @@ The bot should be able to sow more effectively than other methods it should be A
 1. The weight of the bot should be around 2 kg.
 2. The maximum cost of bot should be Rs.4000.
 3. The bot size should be not more than 2 X 2 feet.
-4. The bot should have one campartment of seed storage.1. 
+4. The bot should have one campartment of seed storage.
+5. The bot should work for 3 hrs.  
 # PROBLEM DEFINITION VERSION 1.2
 
   The bot should be able to sow more effectively than other methods it should be Aesthetically pleasing it should be safe 
