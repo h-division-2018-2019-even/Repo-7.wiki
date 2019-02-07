@@ -10,15 +10,15 @@ Sl.No|Question|Answer|Criteria|
 3|Which age group do you want to concentrate on ?| People above 15 years of age|Objective
 4|Should the bot be portable ?|YES | Objective
 5|on what type of regions should it be used?|Hilly regions|Objective
-6|whether it should be remote controlled?|yes|Objective
+6|whether it should be wireless controlled?|yes|Objective
 7|What should be the size of bot ?| size should be 2 X 2 feet| Constraint
 8|How many storage compartment should be there?|one|Constraint
 9|What should be the maximum weight of the bot?| 2 kg| Constraint
 10|cost of bot?|it should not exceed more than 4000|Constraint
-10|Identification of obstacles?|yes|Function
-11|should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
-12|Alarm Detection at the shortage of seeds|yes|Function
-13|should it fertilize the soil|yes|Function
+11|Identification of obstacles?|yes|Function
+12|should the bot should plough the land and then sow the seed|yes,first the land must be ploughed|Function
+13|Alarm Detection at the shortage of seeds|yes|Function
+14|should it fertilize the soil|yes|Function
 
 
 
@@ -34,7 +34,7 @@ S.No | Observation  from Lit. Survey  | Requirements
 
 **LIST OF OBJECTIVES**
  **Objectives**
-1. Effective 
+1. Accuracy  
 2. Remote control
 3. Portable
 4. Storage facility
@@ -43,20 +43,18 @@ S.No | Observation  from Lit. Survey  | Requirements
  
 ## Prioritizing
 
-Objectives |Effective|Remote control|portable |storage facility|User friendly| score
--|-|-|-|-|-|-
-Effective| *** | 1 | 1 | 1 | 1|0| 4
-Remote control| 0| *** | 1 | 1 | 1|0| 3
-portable | 0 | 0 | 0 | *** | 1|1 |2
-Storage facility|0|1|1|***|0|2|
-User Friendly|0|0|1|1|***|2
+Objectives |Accuracy|Wireless control|portable |User friendly| score
+-|-|-|-|-|-
+Accuracy| *** | 1 | 1 | 1|0| 3
+Wireless control| 0| *** | 1 | 1 | 2
+portable | 0 | 1 | *** | 1|2
+User Friendly|0|0|1|***|1
 
 ****Ranking Objectives****
-1. Effective 
-2. Remote control
-3. storage facility
-4. portable 
-5. User Friendly
+1. Accuracy
+2. Wireless control
+3. portable 
+4. User Friendly
 
  
 ## PROBLEM DEFINITION VERSION 1.1
@@ -68,7 +66,7 @@ The bot should be able to sow more effectively than other methods it should be A
 1. The weight of the bot should be around 2 kg.
 2. The maximum cost of bot should be Rs.4000.
 3. The bot size should be not more than 2 X 2 feet.
-
+4. The bot should have one campartment of seed storage.1. 
 # PROBLEM DEFINITION VERSION 1.2
 
   The bot should be able to sow more effectively than other methods it should be Aesthetically pleasing it should be safe 
@@ -76,10 +74,10 @@ The bot should be able to sow more effectively than other methods it should be A
    cost of bot should be Rs.4000.The bot size should be not more than 2 X 2 feet.
 
 ### Functions
-
- 1. It should be able to detect the obstacles.
- 2. The alaram detection at the shortage of seed .
- 3.  It should fetilize the soil.
+ 1. It should plough the land and sow the seeds. 
+ 2. It should be able to detect the obstacles.
+ 3. The alaram detection at the shortage of seed .
+ 4. It should fetilize the soil.
 
 ### PROBLEM DEFINTION VERSION 1.3
 
