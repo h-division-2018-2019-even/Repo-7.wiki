@@ -2,9 +2,9 @@
 ## LIST OF FUNCTIONS
 1. Identification of obstacles.
 2. Ploughing should be done before sowing. 
-3.Machine should indicate the completion of seeds.
-4.Machine should able to water the seeds.
-5.Machine should spray fertilizer.
+3. Machine should indicate the completion of seeds.
+4. Machine should able to water the seeds.
+5. Machine should spray fertilizer.
 
 
 
