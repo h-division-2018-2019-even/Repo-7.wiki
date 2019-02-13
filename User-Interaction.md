@@ -1,12 +1,12 @@
-Sr.no|User Interaction|System Behaviour|
+Sr.no|User Interaction|System Behavior|
 -|-|-
 1|Switch on|Current flows
 2|Switch off|Current stops
 3|Movement
-4|Instructions given to the bot|It recieves and start ploughing
-5|Instruction given to stop|It recieves the instructions and stop ploghing
-6|Dropping of seeds
-7|
-8|
-9|
-10|
+||Instructions given to the bot|It receives and start ploughing
+||Instruction given to stop|It receives the instructions and stop ploughing
+4|Obstacles identification|
+|-|It detects and notifies and start working as earlier
+|
+|
+|
