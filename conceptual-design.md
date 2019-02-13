@@ -4,4 +4,5 @@
 
 ## GLASS BOX REPRESENTATION
 
-![GLASS BOX](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/explore.PNG)
+![glass box](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/12.PNG)
+
