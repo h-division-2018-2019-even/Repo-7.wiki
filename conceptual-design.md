@@ -16,9 +16,13 @@
 
 ![glass box](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/12.PNG)
 
+
 ## function tree
 
 ![function tree](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/struct.PNG)
+
+# design 
+1. ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/IMG_20190214_124322.jpg)
 
 
 
