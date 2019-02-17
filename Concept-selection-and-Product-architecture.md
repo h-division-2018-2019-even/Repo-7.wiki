@@ -39,7 +39,8 @@ Design| Objective |Score given| Justification|
 # Identified list of Subsystems:
 Sl.no|Subsystem name
 -|-
-1.|  |
-2.|  |
-3.|  |
+1.| Obstacle Identification |
+2.| Alarm Detection |
+3.| Sowing and Ploughing |
+4.|Watering seed| 
 ## Functional tree Vs Component Hierachy
