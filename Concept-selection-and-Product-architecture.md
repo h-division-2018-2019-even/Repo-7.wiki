@@ -4,20 +4,36 @@ Objective|Weights
  User friendly|  |
  Portable|   |   
  Safety|    |
- Detecting obstacles|    |
-
-* 
+ Wireless|    |
 
 ## Pugh chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 -|-|-|-|-|-
-Safety| |  |  |   | |
-Ease of Use| |  | | | |
-Portability| |  |  |  |  |
-Use of standard parts| |  | | | |
+User friendly| |  |  |   | |
+Portable| |  | | | |
+Safety| |  |  |  |  |
+wireless| |  | | | |
 Score|  |  |  |  |  |
  (+)Score| |  |  |  | |
  (-)Score |  |  |  |  |  |
 Total |  |  |  |  | |
+
+#  JUSTIFICATION OF  PUGH CHART
+Design| Objective |Score given| Justification|
+-|-|-|-
+ 1| User friendly|   |   |
+ 1|Portable |  |  |
+  1 |  Safety    |    |   |
+   1|  Wireless|   |   |
+2| User friendly|   |   |
+ 2|Portable |  |  |
+  2 |  Safety    |    |   |
+   2|  Wireless|   |   |
+3| User friendly|   |   |
+ 3|Portable |  |  |
+  3 |  Safety    |    |   |
+   3|  Wireless|   |   |
+
+
 
 
