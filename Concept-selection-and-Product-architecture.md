@@ -1,9 +1,12 @@
-# OBJECTIVES
-* Safety
-* Ease of use
-* Portability
-* Use of standard parts
-* Cost
+#  Weight assigned to priortized objective
+Objective|Weights
+-|-
+ User friendly|  |
+ Portable|   |   
+ Safety|    |
+ Detecting obstacles|    |
+
+* 
 
 ## Pugh chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
