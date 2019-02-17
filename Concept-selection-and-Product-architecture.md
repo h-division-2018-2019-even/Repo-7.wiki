@@ -45,38 +45,4 @@ Sl.no|Subsystem name
 4.|Watering seed| 
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
- 1. OBSTACLE IDENTIFICATION:
 
-Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
--|-|-|-|-
- Material|    |     |       |
-Data|    |    |    |
-Energy|    |   |   |
-Spatial|   |   |  |
-
-2. Alarm Detection
-
- Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
--|-|-|-|-
- Material|    |     |       |
-Data|  |   |    |
-Energy|    |   |   |
-Spatial|   |   |  |
-
-3. Sowing and Ploughing
-
- Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
--|-|-|-|-
- Material|    |     |       |
-Data|   |      |    |
-Energy|    |   |   |
-Spatial|   |   |  |
-
-4. Watering Seed
-
-Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
--|-|-|-|-
- Material|    |     |       |
-Data|    |    |    |
-Energy|    |   |   |
-Spatial|   |   |  |
