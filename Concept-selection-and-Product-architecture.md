@@ -13,9 +13,9 @@ User friendly|8 | ++ |+  |-   | Datum|
 Portable| 7| + |0 |+|Datum |
 Safety| 9| + | 0 | 0 | Datum |
 wireless| 5|+  | +|- | Datum|
- (+)Score| | 37 |  |  | 0|
- (-)Score |  | 0 |  |  | 0 |
-Total |  | 37 |  |  | 0|
+ (+)Score| | 37 | 13 | 7 | 0|
+ (-)Score |  | 0 |  0| 13 | 0 |
+Total |  | 37 | 13 | -6 | 0|
 
 #  JUSTIFICATION OF  PUGH CHART
 Design| Objective |Score given| Justification|
