@@ -23,17 +23,17 @@ Total |  | 37 | 13 | -6 | 0|
 Design| Objective |Score given| Justification|
 -|-|-|-
  1| User friendly|  ++ |   |
- 1|Portable |  |  |
-  1 |  Safety    |    |   |
-   1|  Wireless|   |   |
-2| User friendly|   |   |
- 2|Portable |  |  |
-  2 |  Safety    |    |   |
-   2|  Wireless|   |   |
-3| User friendly|   |   |
- 3|Portable |  |  |
-  3 |  Safety    |    |   |
-   3|  Wireless|   |   |
+ 1|Portable |  +|  |
+  1 |  Safety    |+    |   |
+   1|  Wireless| +  |   |
+2| User friendly|  + |   |
+ 2|Portable |0  |  |
+  2 |  Safety    | 0   |   |
+   2|  Wireless| +  |   |
+3| User friendly| -  |   |
+ 3|Portable | + |  |
+  3 |  Safety    |  0  |   |
+   3|  Wireless|  - |   |
 
 ## Selected Design
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/IMG_20190214_130300.jpg)
