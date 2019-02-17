@@ -43,7 +43,7 @@ Sl.no|Subsystem name
 2.| Alarm Detection |
 3.| Sowing and Ploughing |
 4.|Watering seed| 
-## 
+## Clustering of sub-functions and functions into sub-systems in glass box
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
