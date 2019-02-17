@@ -10,13 +10,12 @@ Objective|Weights
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 -|-|-|-|-|-
 User friendly|8 | ++ |+  |-   | Datum|
-Portable| 7|  | | |Datum |
-Safety| 9|  |  |  | Datum |
-wireless| 5|  | | | Datum|
-Score|  |  |  |  | 0 |
- (+)Score| |  |  |  | 0|
- (-)Score |  |  |  |  | 0 |
-Total |  |  |  |  | 0|
+Portable| 7| + |0 |0 |Datum |
+Safety| 9| + | 0 | 0 | Datum |
+wireless| 5|+  | +|- | Datum|
+ (+)Score| | 37 |  |  | 0|
+ (-)Score |  | 0 |  |  | 0 |
+Total |  | 37 |  |  | 0|
 
 #  JUSTIFICATION OF  PUGH CHART
 Design| Objective |Score given| Justification|
