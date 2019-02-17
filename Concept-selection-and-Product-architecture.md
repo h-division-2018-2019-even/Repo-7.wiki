@@ -50,7 +50,7 @@ Sl.no|Subsystem name
 Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
 -|-|-|-|-
  Material|    |     |       |
-Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+Data|    |    |    |
 Energy|    |   |   |
 Spatial|   |   |  |
 
@@ -59,7 +59,7 @@ Spatial|   |   |  |
  Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
 -|-|-|-|-
  Material|    |     |       |
-Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+Data|  |   |    |
 Energy|    |   |   |
 Spatial|   |   |  |
 
@@ -77,6 +77,6 @@ Spatial|   |   |  |
 Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
 -|-|-|-|-
  Material|    |     |       |
-Data|    |    |    |Watering Seed
+Data|    |    |    |
 Energy|    |   |   |
 Spatial|   |   |  |
