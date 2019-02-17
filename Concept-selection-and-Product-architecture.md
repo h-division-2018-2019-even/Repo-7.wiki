@@ -55,21 +55,24 @@ Energy|    |   |   |
 Spatial|   |   |  |
 
 2. 
- 
+ Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+-|-|-|-|-
  Material|    |     |       |
 Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
 Energy|    |   |   |
 Spatial|   |   |  |
 
 3. 
- 
+ Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+-|-|-|-|-
  Material|    |     |       |
 Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
 Energy|    |   |   |
 Spatial|   |   |  |
 
 4. 
-
+Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+-|-|-|-|-
  Material|    |     |       |
 Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
 Energy|    |   |   |
