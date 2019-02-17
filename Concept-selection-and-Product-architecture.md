@@ -43,4 +43,34 @@ Sl.no|Subsystem name
 2.| Alarm Detection |
 3.| Sowing and Ploughing |
 4.|Watering seed| 
-## Functional tree Vs Component Hierachy
+## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
+ # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
+ 1. OBSTACLE IDENTIFICATION:
+
+Interactions|Obstacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+-|-|-|-|-
+ Material|    |     |       |
+Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+Energy|    |   |   |
+Spatial|   |   |  |
+
+2. 
+ 
+ Material|    |     |       |
+Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+Energy|    |   |   |
+Spatial|   |   |  |
+
+3. 
+ 
+ Material|    |     |       |
+Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+Energy|    |   |   |
+Spatial|   |   |  |
+
+4. 
+
+ Material|    |     |       |
+Data|Osacle identification|Alarm Detection|Sowing and Ploughing |Watering Seed
+Energy|    |   |   |
+Spatial|   |   |  |
