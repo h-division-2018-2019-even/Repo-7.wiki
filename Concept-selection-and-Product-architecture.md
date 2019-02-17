@@ -17,10 +17,12 @@ wireless| 5|+  | +|- | Datum|
  (-)Score |  | 0 |  0| 13 | 0 |
 Total |  | 37 | 13 | -6 | 0|
 
+* Design 1 is selected
+
 #  JUSTIFICATION OF  PUGH CHART
 Design| Objective |Score given| Justification|
 -|-|-|-
- 1| User friendly|   |   |
+ 1| User friendly|  ++ |   |
  1|Portable |  |  |
   1 |  Safety    |    |   |
    1|  Wireless|   |   |
