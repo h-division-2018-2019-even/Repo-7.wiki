@@ -64,9 +64,9 @@ Sl.no|Subsystem name
 
 2. 
 
-|    ||subsystem 1||    
+|    ||subsystem 2||    
 -|-|-|-  
-|    |subsystem 2|subsystem3|subsystem 4|
+|    |subsystem 1|subsystem3|subsystem 4|
 |Energy Interaction| yes    | yes   | yes     |
 |Data Interaction|   yes  |    no | no      |
 |Material Interaction| no  |  no   |  no   |
@@ -76,7 +76,7 @@ Sl.no|Subsystem name
 
 |    ||subsystem 3||    
 -|-|-|-  
-|    |subsystem 2|subsystem3|subsystem 4|
+|    |subsystem 1|subsystem 2|subsystem 4|
 |Energy Interaction|   yes  | yes   |  yes    | 
 |Data Interaction|    no |   no  |   yes    | 
 |Material Interaction| no  | no    |    yes | 
