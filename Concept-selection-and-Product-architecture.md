@@ -49,3 +49,42 @@ Sl.no|Subsystem name
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
 
+1. Subsystem 1
+
+|    |Subsystem 2|Subsystem 3|Subsystem 4|
+|----|-----------|--------|-------------|
+|Energy Interaction|     |    |      |
+|Data Interaction|     |     |       |
+|Material Interaction|   |     |     |
+|Spatial Interaction|   |      |     |
+
+2. Subsystem 2
+
+|    |Subsystem 1|Subsystem 3|Subsystem 4|
+|----|-----------|--------|-------------|
+|Energy Interaction|     |    |      |
+|Data Interaction|     |     |       |
+|Material Interaction|   |     |     |
+|Spatial Interaction|   |      |     |
+
+3. Subsystem 3
+
+|    |Subsystem 1|Subsystem 2|Subsystem 4|
+|----|-----------|--------|-------------|
+|Energy Interaction|     |    |      |
+|Data Interaction|     |     |       |
+|Material Interaction|   |     |     |
+|Spatial Interaction|   |      |     |
+
+4. Subsystem 4
+
+|    |Subsystem 1|Subsystem 2|Subsystem 3|
+|----|-----------|--------|-------------|
+|Energy Interaction|     |    |      |
+|Data Interaction|     |     |       |
+|Material Interaction|   |     |     |
+|Spatial Interaction|   |      |     |
+
+
+
+
