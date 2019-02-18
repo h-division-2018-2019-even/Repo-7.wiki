@@ -9,10 +9,10 @@ Objective|Weights
 ## Pugh chart
 Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 -|-|-|-|-|-
-User friendly|8 | ++ |+  |-   | Datum|
-Portable| 7| + |0 |+|Datum |
-Safety| 9| + | 0 | 0 | Datum |
-wireless| 5|+  | +|- | Datum|
+User friendly|8 | ++ |0 |-  | Datum|
+Portable| 7| + |- |+|Datum |
+Safety| 9| + | -- | 0 | Datum |
+wireless| 5|+  | 0|0 | Datum|
  (+)Score| | 37 | 13 | 7 | 0|
  (-)Score |  | 0 |  0| 13 | 0 |
 Total |  | 37 | 13 | -6 | 0|
@@ -22,7 +22,7 @@ Total |  | 37 | 13 | -6 | 0|
 #  JUSTIFICATION OF  PUGH CHART
 Design| Objective |Score given| Justification|
 -|-|-|-
- 1| User friendly|  + | because the bot is very easy to use and there are not much complication in user interface.  |
+ 1| User friendly|  ++ | because the bot is very easy to use and there are not much complication in user interface.  |
  1|Portable |  +| the bot is not more than 2*2 feet |
   1 |  Safety    | +  |because there are no harmful material used and in datum the plouger used is sharp along the end. |
    1|  Wireless| 0 | yes it is wireless.  |
