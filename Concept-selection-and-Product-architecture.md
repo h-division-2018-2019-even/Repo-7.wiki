@@ -52,32 +52,35 @@ Sl.no|Subsystem name
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/123.PNG)
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
 
-1. Subsystem 1 User interface
+1.
 
-|    |Movement|Obstacle indentification|Alaram detection|ploughing and seeding|watering seeds|
-|----|-----------|--------|-------------|-------|-----
-|Energy Interaction|   yes  |  yes |  yes    | | |
-|Data Interaction|   yes  |   no  | no      | | |
-|Material Interaction| no  |  no   | yes    | | |
-|Spatial Interaction| yes  |  yes    | no    | | |
+|    ||subsystem 1||    
+-|-|-|-  
+|    |subsystem 2|subsystem3|subsystem 4|
+|Energy Interaction|   yes  |  yes |  yes    | 
+|Data Interaction|   yes  |   no  | no      | 
+|Material Interaction| no  |  no   | yes    | 
+|Spatial Interaction| yes  |  yes    | no    | 
 
-2. Subsystem 2 Movement
+2. 
 
-|    |User interface|Obstacle identification|Alaram detection|sowing and ploughing|watering|
-|----|-----------|--------|-------------|----|---|
-|Energy Interaction| yes    | yes   | yes     |---|--|
-|Data Interaction|   yes  |    no | no      |---|--|
-|Material Interaction| no  |  no   |  no   |---|---|
-|Spatial Interaction| no  |   no   | no    |--|---|
+|    ||subsystem 1||    
+-|-|-|-  
+|    |subsystem 2|subsystem3|subsystem 4|
+|Energy Interaction| yes    | yes   | yes     |
+|Data Interaction|   yes  |    no | no      |
+|Material Interaction| no  |  no   |  no   |
+|Spatial Interaction| no  |   no   | no    |
 
-3. Subsystem 3 Obstacle Identification
+3. 
 
-|    |User interface|Movement|Alaram detection|sowing and ploughing|watering|
-|----|-----------|--------|-------------|---|--|
-|Energy Interaction|   yes  | yes   |  yes    | | |
-|Data Interaction|    no |   no  |   yes    | | |
-|Material Interaction| no  | no    |    yes | | |
-|Spatial Interaction| yes  |   yes   |  no   | | |
+|    ||subsystem 3||    
+-|-|-|-  
+|    |subsystem 2|subsystem3|subsystem 4|
+|Energy Interaction|   yes  | yes   |  yes    | 
+|Data Interaction|    no |   no  |   yes    | 
+|Material Interaction| no  | no    |    yes | 
+|Spatial Interaction| yes  |   yes   |  no   | 
 
 
 
