@@ -63,21 +63,21 @@ Sl.no|Subsystem name
 
 2. Subsystem 2 Movement
 
-|    |User interface|Obstacle identification|Alaram detection|sowing and ploughing|watering
+|    |User interface|Obstacle identification|Alaram detection|sowing and ploughing|watering|
 |----|-----------|--------|-------------|----|---|
 |Energy Interaction| yes    | yes   | yes     |---|--|
 |Data Interaction|   yes  |    no | no      |---|--|
 |Material Interaction| no  |  no   |  no   |---|---|
 |Spatial Interaction| no  |   no   | no    |--|---|
 
-3. Subsystem 3
+3. Subsystem 3 Obstacle Identification
 
-|    |Subsystem 1|Subsystem 2|Subsystem 4|
-|----|-----------|--------|-------------|
-|Energy Interaction|   yes  | yes   |  yes    |
-|Data Interaction|    no |   no  |   yes    |
-|Material Interaction| no  | no    |    yes |
-|Spatial Interaction| yes  |   yes   |  no   |
+|    |User interface|Movement|Alaram detection|sowing and ploughing|watering|
+|----|-----------|--------|-------------|---|--|
+|Energy Interaction|   yes  | yes   |  yes    | | |
+|Data Interaction|    no |   no  |   yes    | | |
+|Material Interaction| no  | no    |    yes | | |
+|Spatial Interaction| yes  |   yes   |  no   | | |
 
 
 
