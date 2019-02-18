@@ -13,9 +13,9 @@ User friendly|8 | ++ |0 |-  | Datum|
 Portable| 7| + |- |+|Datum |
 Safety| 9| + | -- | 0 | Datum |
 wireless| 5|+  | 0|0 | Datum|
- (+)Score| | 37 | 13 | 7 | 0|
- (-)Score |  | 0 |  0| 13 | 0 |
-Total |  | 37 | 13 | -6 | 0|
+ (+)Score| | 37 | 0 |  7| 0|
+ (-)Score |  | 26 |  0| 8| 0 |
+Total |  | 37 | -26 | -1 | 0|
 
 * Design 1 is selected
 
