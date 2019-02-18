@@ -53,37 +53,30 @@ Sl.no|Subsystem name
 
 |    |Subsystem 2|Subsystem 3|Subsystem 4|
 |----|-----------|--------|-------------|
-|Energy Interaction|     |    |      |
-|Data Interaction|     |     |       |
-|Material Interaction|   |     |     |
-|Spatial Interaction|   |      |     |
+|Energy Interaction|   yes  |  yes |  yes    |
+|Data Interaction|   yes  |   no  | no      |
+|Material Interaction| no  |  no   | yes    |
+|Spatial Interaction| yes  |  yes    | no    |
 
 2. Subsystem 2
 
 |    |Subsystem 1|Subsystem 3|Subsystem 4|
 |----|-----------|--------|-------------|
-|Energy Interaction|     |    |      |
-|Data Interaction|     |     |       |
-|Material Interaction|   |     |     |
-|Spatial Interaction|   |      |     |
+|Energy Interaction| yes    | yes   | yes     |
+|Data Interaction|   yes  |    no | no      |
+|Material Interaction| no  |  no   |  no   |
+|Spatial Interaction| no  |   no   | no    |
 
 3. Subsystem 3
 
 |    |Subsystem 1|Subsystem 2|Subsystem 4|
 |----|-----------|--------|-------------|
-|Energy Interaction|     |    |      |
-|Data Interaction|     |     |       |
-|Material Interaction|   |     |     |
-|Spatial Interaction|   |      |     |
+|Energy Interaction|   yes  | yes   |  yes    |
+|Data Interaction|    no |   no  |   yes    |
+|Material Interaction| no  | no    |    yes |
+|Spatial Interaction| yes  |   yes   |  no   |
 
-4. Subsystem 4
 
-|    |Subsystem 1|Subsystem 2|Subsystem 3|
-|----|-----------|--------|-------------|
-|Energy Interaction|     |    |      |
-|Data Interaction|     |     |       |
-|Material Interaction|   |     |     |
-|Spatial Interaction|   |      |     |
 
 
 
