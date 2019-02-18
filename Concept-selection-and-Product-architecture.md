@@ -48,6 +48,8 @@ Sl.no|Subsystem name
 ## Clustering of sub-functions and functions into sub-systems in glass box
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
+
+![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/123.PNG)
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
 
 1. Subsystem 1 User interface
