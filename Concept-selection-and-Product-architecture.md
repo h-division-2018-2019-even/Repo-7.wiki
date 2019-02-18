@@ -40,23 +40,24 @@ Design| Objective |Score given| Justification|
 # Identified list of Subsystems:
 Sl.no|Subsystem name
 -|-
-1.| Obstacle Identification |
-2.| Alarm Detection |
-3.| Sowing and Ploughing |
-4.|Watering seed| 
+1.|user interface |
+2.| Obstacle Identification |
+3.| Alarm Detection |
+4.| Sowing and Ploughing |
+5.|Watering seed| 
 ## Clustering of sub-functions and functions into sub-systems in glass box
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
 
-1. Subsystem 1
+1. Subsystem 1 User interface
 
-|    |Subsystem 2|Subsystem 3|Subsystem 4|
-|----|-----------|--------|-------------|
-|Energy Interaction|   yes  |  yes |  yes    |
-|Data Interaction|   yes  |   no  | no      |
-|Material Interaction| no  |  no   | yes    |
-|Spatial Interaction| yes  |  yes    | no    |
+|    |Movement|Obstacle indentification|Alaram detection|ploughing and seeding|watering seeds|
+|----|-----------|--------|-------------|-------|-----
+|Energy Interaction|   yes  |  yes |  yes    | | |
+|Data Interaction|   yes  |   no  | no      | | |
+|Material Interaction| no  |  no   | yes    | | |
+|Spatial Interaction| yes  |  yes    | no    | | |
 
 2. Subsystem 2
 
