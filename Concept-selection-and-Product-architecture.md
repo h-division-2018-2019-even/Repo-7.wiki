@@ -22,18 +22,18 @@ Total |  | 37 | 13 | -6 | 0|
 #  JUSTIFICATION OF  PUGH CHART
 Design| Objective |Score given| Justification|
 -|-|-|-
- 1| User friendly|  ++ |   |
- 1|Portable |  +|  |
-  1 |  Safety    |+    |   |
-   1|  Wireless| +  |   |
-2| User friendly|  + |   |
- 2|Portable |0  |  |
-  2 |  Safety    | 0   |   |
-   2|  Wireless| +  |   |
-3| User friendly| -  |   |
- 3|Portable | + |  |
-  3 |  Safety    |  0  |   |
-   3|  Wireless|  - |   |
+ 1| User friendly|  + | because the bot is very easy to use and there are not much complication in user interface.  |
+ 1|Portable |  +| the bot is not more than 2*2 feet |
+  1 |  Safety    | +  |because there are no harmful material used and in datum the plouger used is sharp along the end. |
+   1|  Wireless| 0 | yes it is wireless.  |
+2| User friendly|  0  |  smae as that of datum. |
+ 2|Portable |-  | comparitively large than datum because of the large wheels. |
+  2 |  Safety    | --  |  because the driller is used the bot becomes a bit dangerous. |
+   2|  Wireless| 0  |  yes it is wireless. |
+3| User friendly| -  | a bit complicated to use because the linkage mechanisms are used.  |
+ 3|Portable | + | comparitively smaller becuse of small wheels and rollers used.  |
+  3 |  Safety    |  0  | same as datum.  |
+   3|  Wireless|  0| yes it is wireless.  |
 
 ## Selected Design
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/IMG_20190214_130300.jpg)
