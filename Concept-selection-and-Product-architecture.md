@@ -49,7 +49,7 @@ Sl.no|Subsystem name
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
 
-![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/123.PNG)
+![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/11.PNG)
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
 
 1.
