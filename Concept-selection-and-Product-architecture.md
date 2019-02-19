@@ -42,9 +42,7 @@ Sl.no|Subsystem name
 -|-
 1.|user interface |
 2.| Obstacle Identification |
-3.| Alarm Detection |
-4.| Sowing and Ploughing |
-5.|Watering seed| 
+3.| Alarm Detection | 
 ## Clustering of sub-functions and functions into sub-systems in glass box
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
@@ -57,32 +55,40 @@ Sl.no|Subsystem name
 |    ||subsystem 1||    
 -|-|-|-  
 |    |subsystem 2|subsystem3|subsystem 4|
-|Energy Interaction|   yes  |  yes |  yes    | 
-|Data Interaction|   yes  |   no  | no      | 
-|Material Interaction| no  |  no   | yes    | 
-|Spatial Interaction| yes  |  yes    | no    | 
+|Energy Interaction|   yes  |  yes |   |
+|Data Interaction|   yes  |   no  |   | 
+|Material Interaction| no  |  no   |    |
+|Spatial Interaction| yes  |  yes    |   |
 
 2. 
 
 |    ||subsystem 2||    
 -|-|-|-  
-|    |subsystem 1|subsystem3|subsystem 4|
-|Energy Interaction| yes    | yes   | yes     |
-|Data Interaction|   yes  |    no | no      |
-|Material Interaction| no  |  no   |  no   |
-|Spatial Interaction| no  |   no   | no    |
+|    |subsystem 1|subsystem3|subsystem4  |
+|Energy Interaction| yes    | yes   |   |
+|Data Interaction|   yes  |    no |  |
+|Material Interaction| no  |  no   |   |
+|Spatial Interaction| no  |   no   |     |
 
 3. 
 
 |    ||subsystem 3||    
 -|-|-|-  
-|    |subsystem 1|subsystem 2|subsystem 4|
-|Energy Interaction|   yes  | yes   |  yes    | 
-|Data Interaction|    no |   no  |   yes    | 
-|Material Interaction| no  | no    |    yes | 
-|Spatial Interaction| yes  |   yes   |  no   | 
+|    |subsystem 1|subsystem 2|subsystem4|
+|Energy Interaction|   yes  | yes   |   |
+|Data Interaction|    no |   no  |    |
+|Material Interaction| no  | no    |     |
+|Spatial Interaction| yes  |   yes   |   |
 
+4. 
 
+|    ||subsystem 3||    
+-|-|-|-  
+|    |subsystem 1|subsystem 2|subsystem3|
+|Energy Interaction|   yes  | yes   |   |
+|Data Interaction|    no |   no  |    |
+|Material Interaction| no  | no    |     |
+|Spatial Interaction| yes  |   yes   |   |
 
 
 
