@@ -60,6 +60,8 @@ Sl.no|Subsystem name
 |Data Interaction|   yes |   yes  | yes  | 
 |Material Interaction| no  |  no   | no   |
 |Spatial Interaction| yes  |  yes  |  no |
+
+
 EXPLANATION:
 subsystem 1 shares energy and data with all the four subsystems as energy flows throughout the system continuously.
 subsystem 1 and 4 are held together.
@@ -74,6 +76,8 @@ subsystem 1 and 4 are held together.
 |Data Interaction|   yes  |   no | no |
 |Material Interaction| no  |  no   |  no |
 |Spatial Interaction| yes  |   yes  |  no  |
+
+
 EXPLANATION:
 subsystem 2 has data interaction with 1 because it has to share the signal when obstacle is faced.
 
@@ -87,6 +91,8 @@ subsystem 2 has data interaction with 1 because it has to share the signal when 
 |Data Interaction|    yes |   no  |  yes   |
 |Material Interaction| no  | no    |   yes  |
 |Spatial Interaction| yes  |   yes   |  yes |
+
+
 EXPLANATION:
 subsystem 3 shares data with the 1 as it has to send the signals.seeds are shared with 3 and 4.
 
@@ -99,6 +105,8 @@ subsystem 3 shares data with the 1 as it has to send the signals.seeds are share
 |Data Interaction|  yes |   no  | yes |
 |Material Interaction| no  | no    | yes    |
 |Spatial Interaction| yes  |   yes   | yes  |
+
+
 EXPLANATION:
 subsystem 4 shares data with 3 and 1 because signals are sent . it also shares materials which are seeds with 3.
 
