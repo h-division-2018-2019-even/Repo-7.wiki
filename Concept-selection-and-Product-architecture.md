@@ -7,7 +7,7 @@ Objective|Weights
  Wireless|   5 |
 
 ## Pugh chart
-Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+Objectives|Weight-age|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 -|-|-|-|-|-
 User friendly|8 | ++ |0 |-  | Datum|
 Portable| 7| + |- |+|Datum |
@@ -42,7 +42,8 @@ Sl.no|Subsystem name
 -|-
 1.|user interface |
 2.| Obstacle Identification |
-3.| Alarm Detection | 
+3.| Alarm Detection |
+4.| sowing unit |  
 ## Clustering of sub-functions and functions into sub-systems in glass box
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
@@ -55,40 +56,40 @@ Sl.no|Subsystem name
 |    ||subsystem 1||    
 -|-|-|-  
 |    |subsystem 2|subsystem3|subsystem 4|
-|Energy Interaction|   yes  |  yes |   |
-|Data Interaction|   yes  |   no  |   | 
-|Material Interaction| no  |  no   |    |
-|Spatial Interaction| yes  |  yes    |   |
+|Energy Interaction|   yes  |  yes |  yes |
+|Data Interaction|   yes |   yes  | yes  | 
+|Material Interaction| no  |  no   | yes   |
+|Spatial Interaction| yes  |  yes  |  no |
 
 2. 
 
 |    ||subsystem 2||    
 -|-|-|-  
-|    |subsystem 1|subsystem3|subsystem4  |
-|Energy Interaction| yes    | yes   |   |
-|Data Interaction|   yes  |    no |  |
-|Material Interaction| no  |  no   |   |
-|Spatial Interaction| no  |   no   |     |
+|    |subsystem 1|subsystem 3| subsystem 4  |
+|Energy Interaction| yes    | yes   | yes  |
+|Data Interaction|   yes  |    no | no |
+|Material Interaction| no  |  no   |  no |
+|Spatial Interaction| yes  |   yes  |  no  |
 
 3. 
 
 |    ||subsystem 3||    
 -|-|-|-  
-|    |subsystem 1|subsystem 2|subsystem4|
-|Energy Interaction|   yes  | yes   |   |
-|Data Interaction|    no |   no  |    |
-|Material Interaction| no  | no    |     |
-|Spatial Interaction| yes  |   yes   |   |
+|    |subsystem 1|subsystem 2| subsystem 4|
+|Energy Interaction|   yes  | yes   | yes  |
+|Data Interaction|    yes |   no  |  no   |
+|Material Interaction| no  | no    |   no  |
+|Spatial Interaction| yes  |   yes   |  yes |
 
 4. 
 
-|    ||subsystem 3||    
+|    ||subsystem 4||    
 -|-|-|-  
-|    |subsystem 1|subsystem 2|subsystem3|
-|Energy Interaction|   yes  | yes   |   |
-|Data Interaction|    no |   no  |    |
-|Material Interaction| no  | no    |     |
-|Spatial Interaction| yes  |   yes   |   |
+|    |subsystem 1|subsystem 2|subsystem 3|
+|Energy Interaction|   yes  | yes   | yes  |
+|Data Interaction|    yes |   no  | no  |
+|Material Interaction| no  | no    | no    |
+|Spatial Interaction| yes  |   yes   | yes  |
 
 
 
