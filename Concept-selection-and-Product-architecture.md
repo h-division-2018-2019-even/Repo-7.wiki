@@ -52,20 +52,20 @@ Sl.no|Subsystem name| |
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/11.PNG)
  # SYSTEM INTERACTION DETAILS TABLE(FOR ALL SUBSYSTEMS)
 
-1.
+
 
 |     |subsystem 1| | |   
 -|-|-|- 
 |    |subsystem 2|subsystem3|subsystem4|
-|Energy Interaction|   yes  |  yes | |
-|Data Interaction|   yes |   yes  | |
-|Material Interaction| no  |  no   | |
-|Spatial Interaction| yes  |  yes  |  |
+|Energy Interaction|   yes  |  No | No|
+|Data Interaction|   yes |   No |No |
+|Material Interaction| No  |  No   |No |
+|Spatial Interaction| yes  |  yes  |  Yes|
 
 
 EXPLANATION:
-subsystem 1 shares energy and data with all the four subsystems as energy flows throughout the system continuously.
-subsystem 1 and 4 are held together.
+subsystem 1 
+
 
 
 2. 
@@ -73,14 +73,14 @@ subsystem 1 and 4 are held together.
 |    ||subsystem 2||    
 -|-|-|-  
 |    |subsystem 1|subsystem 3| subsystem 4  |
-|Energy Interaction| yes    | yes   | yes  |
-|Data Interaction|   yes  |   no | no |
-|Material Interaction| no  |  no   |  no |
-|Spatial Interaction| yes  |   yes  |  no  |
+|Energy Interaction| yes    | No | No|
+|Data Interaction|   yes  |   No | No |
+|Material Interaction| No  |  No   |  No |
+|Spatial Interaction| yes  |   yes  |  yes  |
 
 
 EXPLANATION:
-subsystem 2 has data interaction with 1 because it has to share the signal when obstacle is faced.
+subsystem 2 
 
 
 3. 
@@ -88,28 +88,28 @@ subsystem 2 has data interaction with 1 because it has to share the signal when 
 |    ||subsystem 3||    
 -|-|-|-  
 |    |subsystem 1|subsystem 2| subsystem 4|
-|Energy Interaction|   yes  | yes   | yes  |
-|Data Interaction|    yes |   no  |  yes   |
-|Material Interaction| no  | no    |   yes  |
-|Spatial Interaction| yes  |   yes   |  yes |
+|Energy Interaction|   No  | No   | No  |
+|Data Interaction|    No |   No  |  No  |
+|Material Interaction| No  | No    |   yes  |
+|Spatial Interaction| No  |   yes   |  yes |
 
 
 EXPLANATION:
-subsystem 3 shares data with the 1 as it has to send the signals.seeds are shared with 3 and 4.
+subsystem 3 
 
 4. 
 
 |    ||subsystem 4||    
 -|-|-|-  
 |    |subsystem 1|subsystem 2|subsystem 3|
-|Energy Interaction|   yes  | yes   | yes  |
-|Data Interaction|  yes |   no  | yes |
-|Material Interaction| no  | no    | yes    |
-|Spatial Interaction| yes  |   yes   | yes  |
+|Energy Interaction|   No  | yes   | No  |
+|Data Interaction|  No |   No  | No |
+|Material Interaction| No  | No    | No   |
+|Spatial Interaction| No|   yes   | yes  |
 
 
 EXPLANATION:
-subsystem 4 shares data with 3 and 1 because signals are sent . it also shares materials which are seeds with 3.
+subsystem 4 
 
 
 
