@@ -57,14 +57,14 @@ Sl.no|Subsystem name| |
 |     |subsystem 1| | |   
 -|-|-|- 
 |    |subsystem 2|subsystem3|subsystem4|
-|Energy Interaction|   yes  |  No | No|
-|Data Interaction|   yes |   No |No |
+|Energy Interaction|   yes  |  No | No |
+|Data Interaction|   yes |  No | No |
 |Material Interaction| No  |  No   |No |
 |Spatial Interaction| yes  |  yes  |  Yes|
 
 
 EXPLANATION:
-subsystem 1 
+subsystem 1 and 2 has to share energy for moving and seed sowing all the subsystems are connected.
 
 
 
@@ -73,14 +73,15 @@ subsystem 1
 |    ||subsystem 2||    
 -|-|-|-  
 |    |subsystem 1|subsystem 3| subsystem 4  |
-|Energy Interaction| yes    | No | No|
-|Data Interaction|   yes  |   No | No |
+|Energy Interaction| yes |  No  |  No |
+|Data Interaction|   yes  |   No  |  No |
 |Material Interaction| No  |  No   |  No |
 |Spatial Interaction| yes  |   yes  |  yes  |
 
 
 EXPLANATION:
-subsystem 2 
+subsystem 2 and 1 share energy to move and sow seeds,and all the four systems share energy interaction.
+
 
 
 3. 
@@ -91,26 +92,25 @@ subsystem 2
 |Energy Interaction|   No  | No   | No  |
 |Data Interaction|    No |   No  |  No  |
 |Material Interaction| No  | No    |   yes  |
-|Spatial Interaction| No  |   yes   |  yes |
+|Spatial Interaction| yes  |   yes   |  yes |
 
 
 EXPLANATION:
-subsystem 3 
+subsystem 3 share no energy or data because its independent and continous.
 
 4. 
 
 |    ||subsystem 4||    
 -|-|-|-  
 |    |subsystem 1|subsystem 2|subsystem 3|
-|Energy Interaction|   No  | yes   | No  |
+|Energy Interaction|   No  | No  | No  |
 |Data Interaction|  No |   No  | No |
 |Material Interaction| No  | No    | No   |
-|Spatial Interaction| No|   yes   | yes  |
+|Spatial Interaction| yes |   yes   | yes  |
 
 
 EXPLANATION:
-subsystem 4 
-
+subsystem 4 is indepentent of all system so there is no data and energy interaction.
 
 
 
