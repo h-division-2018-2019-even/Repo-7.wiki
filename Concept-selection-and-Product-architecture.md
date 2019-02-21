@@ -38,12 +38,13 @@ Design| Objective |Score given| Justification|
 ## Selected Design
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/IMG_20190214_130300.jpg)
 # Identified list of Subsystems:
-Sl.no|Subsystem name
--|-
-1.|user interface |
-2.| Obstacle Identification |
-3.| Alarm Detection |
-4.| sowing unit |  
+Sl.no|Subsystem name| |
+-|-|-
+1.|Seed sowing unit | Akash Chobari|
+2.| Moving unit | Ankita patil|
+3.|Digging and covering unit| Aditya Mutagi|
+4.| Watering unit |Aashish Kushwaha|
+  
 ## Clustering of sub-functions and functions into sub-systems in glass box
 ![](https://github.com/h-division-2018-2019-even/Repo-7/raw/master/12.PNG)
 ## FUNCTIONAL  TREE Vs COMPONENT HIERARCHY
@@ -53,13 +54,13 @@ Sl.no|Subsystem name
 
 1.
 
-|    ||subsystem 1||    
--|-|-|-  
-|    |subsystem 2|subsystem3|subsystem 4|
-|Energy Interaction|   yes  |  yes |  yes |
-|Data Interaction|   yes |   yes  | yes  | 
-|Material Interaction| no  |  no   | no   |
-|Spatial Interaction| yes  |  yes  |  no |
+|     |subsystem 1| | |   
+-|-|-|- 
+|    |subsystem 2|subsystem3|subsystem4|
+|Energy Interaction|   yes  |  yes | |
+|Data Interaction|   yes |   yes  | |
+|Material Interaction| no  |  no   | |
+|Spatial Interaction| yes  |  yes  |  |
 
 
 EXPLANATION:
