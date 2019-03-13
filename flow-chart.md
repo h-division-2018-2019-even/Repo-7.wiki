@@ -1,6 +1,6 @@
 ## FLOW CHART
 
-![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/flow%20chart.PNG)
+![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/flow%20char.PNG)
 
 ## Flow chart for subsystem-1(Seed Sowing Unit)
 
