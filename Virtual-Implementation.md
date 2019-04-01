@@ -18,6 +18,10 @@
 
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/water%20unit.PNG)
 
+##CIRCUIT DIAGRAM
+
+![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/circuit.PNG)
+
 
 # BIILLING OF MATERIAL
 S.NO|PART NAME | MATERIAL TO BE USED |DESCRIPTION OF THE MATERIAL | QUANTITY REQUIRED |FABRICATION|
