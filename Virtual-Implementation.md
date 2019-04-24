@@ -23,6 +23,14 @@
 ![](https://github.com/h-division-2018-2019-even/Repo-7/blob/master/circuit.PNG)
 
 
+***
+## 3D MODEL
+![faltu3d](https://user-images.githubusercontent.com/46970840/56680980-f6764200-66e5-11e9-8e20-d94793660002.PNG)
+
+***
+
+
+
 # BIILLING OF MATERIAL
 S.NO|PART NAME | MATERIAL TO BE USED |DESCRIPTION OF THE MATERIAL | QUANTITY REQUIRED |FABRICATION|
 -|-|-|-|-|-
