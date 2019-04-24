@@ -1,2 +1,3 @@
 # Abstract
-Seed sowing bot is actually necessary for today's agriculture.Because of labors problem.This bot helps the farmers to become independent of labor in some cases.As this bot helps in saving of time and labor salary.It is more efficient than labor work.    
+Seed sowing bot is actually necessary for today's agriculture.Because of labors problem.This bot helps the farmers to become independent of labor in some cases.As this bot helps in saving of time and labor salary.It is more efficient than labor work.Robots are easy to use and cost efficient and  is very helpful when there is non- availability of sufficient labor. Technology doesn’t stop to grow so the Farmers might have to switch to modern methods in the near future to obtain the maximum profit and product.
+    
